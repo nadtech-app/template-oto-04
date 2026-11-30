@@ -1,0 +1,2977 @@
+{
+  "name": "EGA AutoCare",
+  "source": "/",
+  "contact": {
+    "name": "NAD Technologies",
+    "site": "https://nadtech.app/",
+    "phone": "0859571638",
+    "email": "nad.duyna@gmail.com",
+    "zalo": "https://zalo.me/0859571638",
+    "facebook": "https://www.facebook.com/Saccapabha",
+    "map": "https://www.google.com/maps/search/?api=1&query=10.8760099%2C106.6060001"
+  },
+  "sections": {
+    "flashsale": {
+      "title": "Flash Sale 50% ✨",
+      "subtitle": ""
+    },
+    "coupons": {
+      "title": "Mã ưu đãi dành cho bạn",
+      "subtitle": "Áp dụng ngay khi thanh toán, cập nhật liên tục theo tuần."
+    },
+    "product_slider_2": {
+      "title": "DỊCH VỤ CHĂM SÓC XE",
+      "subtitle": "Tận tâm chăm sóc – Giữ trọn giá trị – Khẳng định đẳng cấp."
+    },
+    "process-steps": {
+      "title": "Quy trình chuyên nghiệp",
+      "subtitle": "Minh bạch, chuẩn hoá từng bước để bạn hoàn toàn yên tâm."
+    },
+    "before-after": {
+      "title": "Trước & Sau khi chăm sóc",
+      "subtitle": "Kéo thanh trượt để thấy khác biệt rõ rệt sau khi sử dụng dịch vụ."
+    },
+    "service-pricing": {
+      "title": "Bảng giá gói dịch vụ",
+      "subtitle": "Chọn gói phù hợp với nhu cầu chăm sóc xe của bạn."
+    },
+    "product-tabs": {
+      "title": "Sản phẩm theo từng dịch vụ chăm sóc",
+      "subtitle": "Chọn đúng sản phẩm cho nhu cầu ngoại thất, nội thất hay phụ kiện."
+    },
+    "product_slider_1": {
+      "title": "Sản phẩm bán chạy",
+      "subtitle": "Được khách hàng lựa chọn nhiều nhất trong tháng."
+    },
+    "video-review": {
+      "title": "Video chăm sóc xe",
+      "subtitle": "Xem quy trình thực tế trước khi đặt lịch, minh bạch từng bước."
+    },
+    "hot-spots": {
+      "title": "Chăm chút từng chi tiết xe",
+      "subtitle": ""
+    },
+    "blogs": {
+      "title": "Cẩm nang chăm sóc xe",
+      "subtitle": "Kiến thức chăm xe từ đội ngũ kỹ thuật, cập nhật mỗi tuần."
+    }
+  },
+  "pages": {
+    "/dich-vu": {
+      "title": "Dịch vụ",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/rua-xe-detailing",
+        "/khu-mui-diet-khuan-ozone",
+        "/detailing-noi-that-cao-cap",
+        "/danh-bong-phuc-hoi-son",
+        "/dan-phim-cach-nhiet",
+        "/ev-clean-refresh",
+        "/dan-ppf-nhap-khau",
+        "/phu-ceramic-cao-cap"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": true
+    },
+    "/bang-gia": {
+      "title": "Bảng giá dịch vụ",
+      "description": "Bảng giá minh bạch cho từng gói chăm sóc xe. So sánh chi tiết để chọn gói phù hợp nhất.",
+      "kind": "pricing",
+      "tables": [
+        {
+          "title": "Rửa & Vệ sinh",
+          "body": "<table>\n<thead>\n<tr>\n<th>Rửa &amp; Vệ sinh<br/>Gói dịch vụ</th>\n<th>Rửa tiêu chuẩn</th>\n<th>Rửa nâng cao</th>\n<th>\n<h6>Rửa chi tiết</h6>\n</th>\n<th>Rửa Premium</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cấp độ</td>\n<td>Cơ bản</td>\n<td>Phổ biến</td>\n<td>Nâng cao</td>\n<td>Cao cấp</td>\n</tr>\n<tr>\n<td>Giá</td>\n<td>150.000đ</td>\n<td>250.000đ</td>\n<td>450.000đ</td>\n<td>700.000đ</td>\n</tr>\n<tr>\n<td>Ghi chú</td>\n<td>/ lần</td>\n<td>/ lần</td>\n<td>/ lần</td>\n<td>/ lần</td>\n</tr>\n<tr>\n<td>Rửa ngoại thất<br/>Bọt tuyết, rửa xe, vệ sinh mâm lốp</td>\n<td>v</td>\n<td>v</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Vệ sinh nội thất cơ bản<br/>Hút bụi, lau chùi bề mặt</td>\n<td>✓</td>\n<td>✓</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Vệ sinh chi tiết nội thất<br/>Vệ sinh sâu từng ngóc ngách</td>\n<td>x</td>\n<td>✓</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Vệ sinh khoang máy<br/>Làm sạch &amp; bảo dưỡng khoang máy</td>\n<td>✗</td>\n<td>✗</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Khử mùi &amp; diệt khuẩn<br/>Khử mùi nội thất, diệt khuẩn</td>\n<td>✗</td>\n<td>✗</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Dưỡng lốp &amp; bảo vệ nhựa<br/>Dưỡng lốp, bảo vệ chi tiết nhựa</td>\n<td>✗</td>\n<td>✓</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n</tbody>\n</table>"
+        },
+        {
+          "title": "Chăm sóc ngoại thất",
+          "body": "<table>\n<thead>\n<tr>\n<th>Chăm sóc ngoại thất<br/>Gói dịch vụ</th>\n<th>Đánh bóng 1 bước</th>\n<th>Đánh bóng 2 bước</th>\n<th>\n<h6>Phủ Ceramic</h6>\n</th>\n<th>Ceramic + PPF</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cấp độ</td>\n<td>Cơ bản</td>\n<td>Phổ biến</td>\n<td>Nâng cao</td>\n<td>Cao cấp</td>\n</tr>\n<tr>\n<td>Giá</td>\n<td>800.000đ</td>\n<td>1.500.000đ</td>\n<td>4.500.000đ</td>\n<td>12.000.000đ</td>\n</tr>\n<tr>\n<td>Ghi chú</td>\n<td>/ lần</td>\n<td>/ lần</td>\n<td>/ gói</td>\n<td>/ gói</td>\n</tr>\n<tr>\n<td>Xử lý xước nhẹ<br/>Đánh bóng xoá vệt xước xoáy nhẹ</td>\n<td>✓</td>\n<td>✓</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Phục hồi độ bóng sâu<br/>Đánh bóng nhiều cấp độ, phục hồi sơn xỉn màu</td>\n<td>✗</td>\n<td>✓</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Phủ Ceramic bảo vệ sơn<br/>Lớp phủ chống bám bẩn, chống oxy hoá</td>\n<td>✗</td>\n<td>✗</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Dán PPF chống đá văng<br/>Phim bảo vệ sơn, tự phục hồi xước nhẹ</td>\n<td>✗</td>\n<td>✗</td>\n<td>✗</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Bảo hành lớp phủ<br/>Thời hạn bảo hành hiệu quả lớp phủ</td>\n<td>✗</td>\n<td>✗</td>\n<td>24 tháng</td>\n<td>36 tháng</td>\n</tr>\n</tbody>\n</table>"
+        },
+        {
+          "title": "Chăm sóc nội thất",
+          "body": "<table>\n<thead>\n<tr>\n<th>Chăm sóc nội thất<br/>Gói dịch vụ</th>\n<th>Vệ sinh cơ bản</th>\n<th>Vệ sinh chi tiết</th>\n<th>\n<h6>Detailing nội thất</h6>\n</th>\n<th>Detailing + Ozone</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cấp độ</td>\n<td>Cơ bản</td>\n<td>Phổ biến</td>\n<td>Nâng cao</td>\n<td>Cao cấp</td>\n</tr>\n<tr>\n<td>Giá</td>\n<td>300.000đ</td>\n<td>600.000đ</td>\n<td>900.000đ</td>\n<td>1.400.000đ</td>\n</tr>\n<tr>\n<td>Ghi chú</td>\n<td>/ lần</td>\n<td>/ lần</td>\n<td>/ lần</td>\n<td>/ lần</td>\n</tr>\n<tr>\n<td>Hút bụi toàn bộ khoang lái<br/>Kể cả gầm ghế, khe cửa</td>\n<td>✓</td>\n<td>✓</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Vệ sinh ghế da / nỉ<br/>Dụng cụ chuyên dụng theo chất liệu</td>\n<td>✗</td>\n<td>✓</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Dưỡng da &amp; nhựa<br/>Chống nứt nẻ, bạc màu</td>\n<td>✗</td>\n<td>✗</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Khử mùi bằng máy Ozone<br/>Diệt khuẩn, khử mùi tận gốc</td>\n<td>✗</td>\n<td>✗</td>\n<td>✗</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Vệ sinh trần xe<br/>Làm sạch trần, không để lại ố nước</td>\n<td>✗</td>\n<td>✗</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n</tbody>\n</table>"
+        },
+        {
+          "title": "Dịch vụ khác",
+          "body": "<table>\n<thead>\n<tr>\n<th>Dịch vụ khác<br/>Gói dịch vụ</th>\n<th>Gói cơ bản</th>\n<th>Gói nâng cao</th>\n<th>\n<h6>Gói toàn diện</h6>\n</th>\n<th>Gói VIP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cấp độ</td>\n<td>Cơ bản</td>\n<td>Phổ biến</td>\n<td>Nâng cao</td>\n<td>Cao cấp</td>\n</tr>\n<tr>\n<td>Giá</td>\n<td>500.000đ</td>\n<td>1.500.000đ</td>\n<td>2.800.000đ</td>\n<td>4.000.000đ</td>\n</tr>\n<tr>\n<td>Ghi chú</td>\n<td>/ gói</td>\n<td>/ gói</td>\n<td>/ gói</td>\n<td>/ gói</td>\n</tr>\n<tr>\n<td>Dán phim cách nhiệt<br/>Giảm nóng, chống tia UV</td>\n<td>✓</td>\n<td>✓</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Phủ gầm chống ồn<br/>Cách âm, chống han gỉ gầm xe</td>\n<td>✗</td>\n<td>✓</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Vệ sinh khoang máy<br/>Làm sạch, dưỡng bảo vệ khoang máy</td>\n<td>✗</td>\n<td>✗</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Kiểm tra &amp; bổ sung dung dịch<br/>Nước làm mát, nước rửa kính, dầu phanh</td>\n<td>✗</td>\n<td>✗</td>\n<td>✓</td>\n<td>✓</td>\n</tr>\n<tr>\n<td>Cứu hộ ưu tiên 24/7<br/>Hỗ trợ khẩn cấp trong thời gian bảo hành gói</td>\n<td>✗</td>\n<td>✗</td>\n<td>✗</td>\n<td>✓</td>\n</tr>\n</tbody>\n</table>"
+        }
+      ]
+    },
+    "/cham-soc-ngoai-that": {
+      "title": "Chăm sóc ngoại thất",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/rua-xe-detailing",
+        "/danh-bong-phuc-hoi-son",
+        "/dan-phim-cach-nhiet"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": true
+    },
+    "/rua-xe-detailing": {
+      "title": "Rửa Xe Detailing Ngoại Thất",
+      "description": "Rửa xe theo quy trình detailing chuẩn: phun bọt tuyết, rửa 2 xô với găng chuyên dụng, làm khô microfiber — sạch sâu mà hạn chế tối đa xước xoáy. Hạng mục gồm Phun bọt tuyết & xả tiền xử lý Rửa 2 xô với găng chuyên dụng Làm khô bằng khăn microfiber & thổi khe Dưỡng lốp, nhựa & chi tiết ngoại thất Thông số dịch vụ Thời g",
+      "kind": "service",
+      "short": "Rửa xe chuẩn detailing 2 xô, hạn chế xước xoáy, dưỡng lốp & chi tiết.",
+      "price": "250.000₫",
+      "oldPrice": "",
+      "brand": "AutoCare Studio",
+      "gallery": [
+        "/sites/autocare/rua-xe-detailing-1-229e5a10.webp",
+        "/sites/autocare/wash-before-1200-f6c24837.webp",
+        "/sites/autocare/wash-after-1200-7cdef8bf.webp"
+      ],
+      "body": "<div>\n<p>Rửa xe theo quy trình detailing chuẩn: phun bọt tuyết, rửa 2 xô với găng chuyên dụng, làm khô microfiber — sạch sâu mà hạn chế tối đa xước xoáy.</p><h6>Hạng mục gồm</h6><ul><li>Phun bọt tuyết &amp; xả tiền xử lý</li><li>Rửa 2 xô với găng chuyên dụng</li><li>Làm khô bằng khăn microfiber &amp; thổi khe</li><li>Dưỡng lốp, nhựa &amp; chi tiết ngoại thất</li></ul><h6>Thông số dịch vụ</h6><table><tbody><tr><td>Thời gian thi công</td><td>45 - 60 phút</td></tr><tr><td>Ưu điểm</td><td>Hạn chế xước xoáy</td></tr><tr><td>Tần suất</td><td>1 - 2 tuần/lần</td></tr><tr><td>Loại xe phù hợp</td><td>Sedan / SUV / Bán tải / EV</td></tr></tbody></table><h6>Câu hỏi thường gặp</h6><h3>Khác gì rửa xe thường?</h3><p>Quy trình 2 xô + găng chuyên dụng giảm mạnh xước xoáy so với rửa thường.</p><h3>Có làm khô kỹ không?</h3><p>Có, dùng khăn microfiber và máy thổi để khô hoàn toàn, tránh đọng nước.</p>\n</div>",
+      "videos": [
+        {
+          "title": "Rửa Xe Detailing Ngoại Thất - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Rửa Xe Detailing Ngoại Thất - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Rửa Xe Detailing Ngoại Thất - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Rửa Xe Detailing Ngoại Thất - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Rửa Xe Detailing Ngoại Thất - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [
+        {
+          "title": "",
+          "before": "/sites/autocare/wash-before-1200-f6c24837.webp",
+          "after": "/sites/autocare/wash-after-1200-7cdef8bf.webp"
+        }
+      ],
+      "related": [],
+      "process": [
+        {
+          "title": "Tiếp nhận & đánh giá",
+          "text": "Ghi nhận tình trạng xe",
+          "image": ""
+        },
+        {
+          "title": "Xả bẩn thô",
+          "text": "Phun bọt tuyết, xịt áp lực",
+          "image": ""
+        },
+        {
+          "title": "Rửa thân xe",
+          "text": "Găng rửa chuyên dụng, tránh xước",
+          "image": ""
+        },
+        {
+          "title": "Làm khô & thổi kẽ",
+          "text": "Khăn microfiber, thổi khe",
+          "image": ""
+        },
+        {
+          "title": "Dưỡng lốp & nhựa",
+          "text": "Làm mới chi tiết ngoại thất",
+          "image": ""
+        },
+        {
+          "title": "Kiểm tra & bàn giao",
+          "text": "Sạch, khô, bóng",
+          "image": ""
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Cam kết & Bảo hành",
+          "body": "<div id=\"svc-tab-1\">\n<div>\n<div>\n<div></div>\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách đặt lịch",
+          "body": "<div id=\"svc-tab-2\">\n<div>\n<div>\n<div></div>\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/danh-bong-phuc-hoi-son": {
+      "title": "Đánh Bóng Phục Hồi Sơn",
+      "description": "Đánh bóng phục hồi đa bước xử lý xước xoáy, vết mờ, ố sơn, trả lại độ trong và bóng sâu — nền tảng trước khi phủ ceramic. Hạng mục gồm Rửa & tẩy khoáng bề mặt Đánh bóng đa bước theo tình trạng sơn Làm sạch bụi bột, kiểm tra dưới đèn Phủ sáp/sealant bảo vệ tạm thời Thông số dịch vụ Kết quả Xoá 80 - 95% xước xoáy nhẹ Thờ",
+      "kind": "service",
+      "short": "Xoá xước xoáy, phục hồi độ trong và độ bóng sâu cho lớp sơn.",
+      "price": "1.200.000₫",
+      "oldPrice": "",
+      "brand": "AutoCare Studio",
+      "gallery": [
+        "/sites/autocare/danh-bong-phuc-hoi-son-1-d598e539.webp",
+        "/sites/autocare/polish-before-1200-f98097ef.webp",
+        "/sites/autocare/polish-after-1200-71c7e7af.webp"
+      ],
+      "body": "<div>\n<p>Đánh bóng phục hồi đa bước xử lý xước xoáy, vết mờ, ố sơn, trả lại độ trong và bóng sâu — nền tảng trước khi phủ ceramic.</p><h6>Hạng mục gồm</h6><ul><li>Rửa &amp; tẩy khoáng bề mặt</li><li>Đánh bóng đa bước theo tình trạng sơn</li><li>Làm sạch bụi bột, kiểm tra dưới đèn</li><li>Phủ sáp/sealant bảo vệ tạm thời</li></ul><h6>Thông số dịch vụ</h6><table><tbody><tr><td>Kết quả</td><td>Xoá 80 - 95% xước xoáy nhẹ</td></tr><tr><td>Thời gian thi công</td><td>4 - 8 giờ</td></tr><tr><td>Bàn giao</td><td>Kèm ảnh trước/sau</td></tr><tr><td>Loại xe phù hợp</td><td>Sedan / SUV / Bán tải</td></tr></tbody></table><h6>Câu hỏi thường gặp</h6><h3>Đánh bóng có làm mỏng sơn không?</h3><p>Thi công đúng kỹ thuật chỉ xử lý lớp clear-coat rất mỏng, an toàn cho sơn.</p><h3>Có nên đánh bóng trước khi phủ ceramic?</h3><p>Nên — bề mặt phẳng mịn giúp lớp ceramic bám và lên bóng đẹp hơn.</p>\n</div>",
+      "videos": [
+        {
+          "title": "Đánh Bóng Phục Hồi Sơn - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Đánh Bóng Phục Hồi Sơn - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Đánh Bóng Phục Hồi Sơn - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Đánh Bóng Phục Hồi Sơn - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Đánh Bóng Phục Hồi Sơn - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [
+        {
+          "title": "",
+          "before": "/sites/autocare/polish-before-1200-f98097ef.webp",
+          "after": "/sites/autocare/polish-after-1200-71c7e7af.webp"
+        }
+      ],
+      "related": [],
+      "process": [
+        {
+          "title": "Kiểm tra tình trạng sơn",
+          "text": "Đánh giá xước xoáy, độ mờ",
+          "image": ""
+        },
+        {
+          "title": "Rửa & tẩy khoáng",
+          "text": "Làm sạch bề mặt",
+          "image": ""
+        },
+        {
+          "title": "Đánh bóng đa bước",
+          "text": "Xử lý xước, phục hồi độ trong",
+          "image": ""
+        },
+        {
+          "title": "Làm sạch bụi bột",
+          "text": "Kiểm tra dưới đèn chuyên dụng",
+          "image": ""
+        },
+        {
+          "title": "Bảo vệ bề mặt",
+          "text": "Phủ sáp/sealant bảo vệ",
+          "image": ""
+        },
+        {
+          "title": "Nghiệm thu",
+          "text": "Bàn giao kết quả kèm ảnh",
+          "image": ""
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Cam kết & Bảo hành",
+          "body": "<div id=\"svc-tab-1\">\n<div>\n<div>\n<div></div>\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách đặt lịch",
+          "body": "<div id=\"svc-tab-2\">\n<div>\n<div>\n<div></div>\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/dan-phim-cach-nhiet": {
+      "title": "Dán Phim Cách Nhiệt",
+      "description": "Phim cách nhiệt chính hãng giảm nhiệt, chống chói và tia UV hại da, giữ khoang lái mát; với xe điện còn giúp tiết kiệm điện điều hoà, tăng quãng đường. Hạng mục gồm Tư vấn chọn dòng phim theo nhu cầu Dán kính lái + kính hông + kính sau Xử lý không bụi, không bọt khí Bảo hành phim chính hãng Thông số dịch vụ Bảo hành Th",
+      "kind": "service",
+      "short": "Giảm nóng khoang lái, chống chói, chống tia UV — tiết kiệm điện điều hoà.",
+      "price": "3.500.000₫",
+      "oldPrice": "",
+      "brand": "AutoCare Studio",
+      "gallery": [
+        "/sites/autocare/dan-phim-cach-nhiet-1-ddaad93c.webp",
+        "/sites/autocare/phim-before-1200-512a3169.webp",
+        "/sites/autocare/phim-after-1200-ef511b25.webp"
+      ],
+      "body": "<div>\n<p>Phim cách nhiệt chính hãng giảm nhiệt, chống chói và tia UV hại da, giữ khoang lái mát; với xe điện còn giúp tiết kiệm điện điều hoà, tăng quãng đường.</p><h6>Hạng mục gồm</h6><ul><li>Tư vấn chọn dòng phim theo nhu cầu</li><li>Dán kính lái + kính hông + kính sau</li><li>Xử lý không bụi, không bọt khí</li><li>Bảo hành phim chính hãng</li></ul><h6>Thông số dịch vụ</h6><table><tbody><tr><td>Bảo hành</td><td>Theo dòng phim (2 - 7 năm)</td></tr><tr><td>Chống tia UV</td><td>Đến 99%</td></tr><tr><td>Thời gian thi công</td><td>3 - 4 giờ</td></tr><tr><td>Loại xe phù hợp</td><td>Sedan / SUV / Bán tải / EV</td></tr></tbody></table><h6>Câu hỏi thường gặp</h6><h3>Phim cách nhiệt có làm tối kính quá không?</h3><p>Có nhiều mức sáng/tối; kỹ thuật viên tư vấn mức phù hợp luật và tầm nhìn.</p><h3>Dán phim ảnh hưởng cảm biến/định vị xe điện không?</h3><p>Không, chúng tôi chọn dòng phim không kim loại, không ảnh hưởng sóng.</p>\n</div>",
+      "videos": [
+        {
+          "title": "Dán Phim Cách Nhiệt - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Dán Phim Cách Nhiệt - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Dán Phim Cách Nhiệt - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Dán Phim Cách Nhiệt - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Dán Phim Cách Nhiệt - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [
+        {
+          "title": "",
+          "before": "/sites/autocare/phim-before-1200-512a3169.webp",
+          "after": "/sites/autocare/phim-after-1200-ef511b25.webp"
+        }
+      ],
+      "related": [],
+      "process": [
+        {
+          "title": "Kiểm tra & tư vấn",
+          "text": "Chọn dòng phim theo nhu cầu cách nhiệt",
+          "image": ""
+        },
+        {
+          "title": "Vệ sinh kính",
+          "text": "Làm sạch bụi, keo cũ",
+          "image": ""
+        },
+        {
+          "title": "Đo & cắt phim",
+          "text": "Cắt chuẩn theo kích thước kính",
+          "image": ""
+        },
+        {
+          "title": "Dán phim",
+          "text": "Thi công không bụi, không bọt",
+          "image": ""
+        },
+        {
+          "title": "Gạt nước & sấy khô",
+          "text": "Đảm bảo trong, không loang",
+          "image": ""
+        },
+        {
+          "title": "Nghiệm thu & bảo hành",
+          "text": "Bàn giao, hướng dẫn sử dụng",
+          "image": ""
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Cam kết & Bảo hành",
+          "body": "<div id=\"svc-tab-1\">\n<div>\n<div>\n<div></div>\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách đặt lịch",
+          "body": "<div id=\"svc-tab-2\">\n<div>\n<div>\n<div></div>\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/bao-ve-son-cao-cap": {
+      "title": "Bảo vệ sơn cao cấp",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/dan-ppf-nhap-khau",
+        "/phu-ceramic-cao-cap"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": true
+    },
+    "/dan-ppf-nhap-khau": {
+      "title": "Dán PPF Nhập Khẩu",
+      "description": "PPF (Paint Protection Film) nhập khẩu tự phục hồi vết xước nhẹ, chống đá văng, ố vàng, giữ nguyên lớp sơn zin khi bán lại xe. Hạng mục gồm Vệ sinh & chuẩn bị bề mặt sơn Cắt phim theo khuôn số hoá đúng dòng xe Dán phủ toàn xe hoặc phần đầu xe Sấy định hình & kiểm tra mép phim Thông số dịch vụ Bảo hành 60 tháng Khả năng ",
+      "kind": "service",
+      "short": "Phim bảo vệ sơn chống xước đá văng, giữ sơn zin, bảo hành đến 5 năm.",
+      "price": "15.000.000₫",
+      "oldPrice": "",
+      "brand": "AutoCare Studio",
+      "gallery": [
+        "/sites/autocare/dan-ppf-nhap-khau-1-7163ceeb.webp",
+        "/sites/autocare/ppf-before-1200-8995277c.webp",
+        "/sites/autocare/ppf-after-1200-4ed0f228.webp"
+      ],
+      "body": "<div>\n<p>PPF (Paint Protection Film) nhập khẩu tự phục hồi vết xước nhẹ, chống đá văng, ố vàng, giữ nguyên lớp sơn zin khi bán lại xe.</p><h6>Hạng mục gồm</h6><ul><li>Vệ sinh &amp; chuẩn bị bề mặt sơn</li><li>Cắt phim theo khuôn số hoá đúng dòng xe</li><li>Dán phủ toàn xe hoặc phần đầu xe</li><li>Sấy định hình &amp; kiểm tra mép phim</li></ul><h6>Thông số dịch vụ</h6><table><tbody><tr><td>Bảo hành</td><td>60 tháng</td></tr><tr><td>Khả năng</td><td>Tự phục hồi xước nhẹ</td></tr><tr><td>Thời gian thi công</td><td>2 - 3 ngày</td></tr><tr><td>Loại xe phù hợp</td><td>Sedan / SUV / Bán tải / EV</td></tr></tbody></table><h6>Câu hỏi thường gặp</h6><h3>PPF khác gì ceramic?</h3><p>PPF là lớp phim dày chống va đập vật lý; ceramic là lớp phủ mỏng chống hoá chất &amp; UV. Có thể kết hợp cả hai.</p><h3>Dán PPF có bong mép không?</h3><p>Nếu thi công đúng kỹ thuật và bảo hành chính hãng thì không; chúng tôi bảo hành bong mép trong thời hạn.</p>\n</div>",
+      "videos": [
+        {
+          "title": "Dán PPF Nhập Khẩu - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Dán PPF Nhập Khẩu - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Dán PPF Nhập Khẩu - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Dán PPF Nhập Khẩu - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Dán PPF Nhập Khẩu - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [
+        {
+          "title": "",
+          "before": "/sites/autocare/ppf-before-1200-8995277c.webp",
+          "after": "/sites/autocare/ppf-after-1200-4ed0f228.webp"
+        }
+      ],
+      "related": [],
+      "process": [
+        {
+          "title": "Kiểm tra & báo giá",
+          "text": "Soi bề mặt sơn, tư vấn phạm vi dán",
+          "image": ""
+        },
+        {
+          "title": "Vệ sinh & chuẩn bị sơn",
+          "text": "Rửa, tẩy khoáng, lau cồn",
+          "image": ""
+        },
+        {
+          "title": "Cắt phim theo khuôn số hoá",
+          "text": "Dữ liệu chuẩn theo dòng xe",
+          "image": ""
+        },
+        {
+          "title": "Dán & định hình phim",
+          "text": "Thi công trong phòng kín",
+          "image": ""
+        },
+        {
+          "title": "Sấy & xử lý mép",
+          "text": "Đảm bảo bám chắc, mép gọn",
+          "image": ""
+        },
+        {
+          "title": "Nghiệm thu & bảo hành",
+          "text": "Bàn giao, xuất phiếu bảo hành",
+          "image": ""
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Cam kết & Bảo hành",
+          "body": "<div id=\"svc-tab-1\">\n<div>\n<div>\n<div></div>\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách đặt lịch",
+          "body": "<div id=\"svc-tab-2\">\n<div>\n<div>\n<div></div>\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/phu-ceramic-cao-cap": {
+      "title": "Phủ Ceramic Cao Cấp 9H",
+      "description": "Phủ ceramic 9H bảo vệ lớp sơn khỏi tia UV, phân chim, nhựa cây và vết ố nước, giữ độ bóng như mới. Phù hợp cả xe điện đỗ ngoài trời. Hạng mục gồm Rửa detailing 2 xô + tẩy khoáng, đất sét toàn xe Đánh bóng phục hồi 1 bước (paint-correction) Phủ ceramic 9H thân vỏ + kính lái Phủ nano mâm & cản nhựa Thông số dịch vụ Bảo h",
+      "kind": "service",
+      "short": "Bảo vệ sơn 24 tháng, chống UV & bám bẩn, độ cứng 9H. Giá theo cỡ xe.",
+      "price": "8.000.000₫",
+      "oldPrice": "10.000.000₫",
+      "brand": "AutoCare Studio",
+      "gallery": [
+        "/sites/autocare/phu-ceramic-cao-cap-1-7901a0c8.webp",
+        "/sites/autocare/ceramic-before-1200-a2949da8.webp",
+        "/sites/autocare/ceramic-after-1200-6301f353.webp"
+      ],
+      "body": "<div>\n<p>Phủ ceramic 9H bảo vệ lớp sơn khỏi tia UV, phân chim, nhựa cây và vết ố nước, giữ độ bóng như mới. Phù hợp cả xe điện đỗ ngoài trời.</p><h6>Hạng mục gồm</h6><ul><li>Rửa detailing 2 xô + tẩy khoáng, đất sét toàn xe</li><li>Đánh bóng phục hồi 1 bước (paint-correction)</li><li>Phủ ceramic 9H thân vỏ + kính lái</li><li>Phủ nano mâm &amp; cản nhựa</li></ul><h6>Thông số dịch vụ</h6><table><tbody><tr><td>Bảo hành</td><td>24 tháng</td></tr><tr><td>Độ cứng</td><td>9H</td></tr><tr><td>Thời gian thi công</td><td>1,5 ngày</td></tr><tr><td>Loại xe phù hợp</td><td>Sedan / SUV / Bán tải / EV</td></tr></tbody></table><h6>Câu hỏi thường gặp</h6><h3>Phủ ceramic có cần bảo dưỡng không?</h3><p>Có, nên rửa đúng cách và bảo dưỡng lớp phủ định kỳ 6 tháng để duy trì hiệu quả.</p><h3>Xe điện phủ ceramic được không?</h3><p>Hoàn toàn được — ceramic còn giúp giảm hấp thụ nhiệt, tốt cho xe điện.</p>\n</div>",
+      "videos": [
+        {
+          "title": "Phủ Ceramic Cao Cấp 9H - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Phủ Ceramic Cao Cấp 9H - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Phủ Ceramic Cao Cấp 9H - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Phủ Ceramic Cao Cấp 9H - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Phủ Ceramic Cao Cấp 9H - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [
+        {
+          "title": "",
+          "before": "/sites/autocare/ceramic-before-1200-a2949da8.webp",
+          "after": "/sites/autocare/ceramic-after-1200-6301f353.webp"
+        }
+      ],
+      "related": [],
+      "process": [
+        {
+          "title": "Kiểm tra & báo giá",
+          "text": "Soi lỗi sơn, tư vấn gói theo tình trạng xe",
+          "image": ""
+        },
+        {
+          "title": "Rửa & tẩy khoáng",
+          "text": "Rửa 2 xô, đất sét, tẩy sắt",
+          "image": ""
+        },
+        {
+          "title": "Đánh bóng",
+          "text": "Xử lý xước xoáy, phục hồi độ trong của sơn",
+          "image": ""
+        },
+        {
+          "title": "Phủ ceramic",
+          "text": "Thi công trong phòng kín kiểm soát bụi",
+          "image": ""
+        },
+        {
+          "title": "Sấy & kết tinh",
+          "text": "Đèn hồng ngoại, để lớp phủ ổn định",
+          "image": ""
+        },
+        {
+          "title": "Nghiệm thu & bảo hành",
+          "text": "Bàn giao, xuất phiếu bảo hành điện tử",
+          "image": ""
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Cam kết & Bảo hành",
+          "body": "<div id=\"svc-tab-1\">\n<div>\n<div>\n<div></div>\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách đặt lịch",
+          "body": "<div id=\"svc-tab-2\">\n<div>\n<div>\n<div></div>\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/noi-that-xe-dien": {
+      "title": "Nội thất & Xe điện",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/khu-mui-diet-khuan-ozone",
+        "/detailing-noi-that-cao-cap",
+        "/ev-clean-refresh"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": true
+    },
+    "/detailing-noi-that-cao-cap": {
+      "title": "Detailing Nội Thất Cao Cấp",
+      "description": "Chăm sóc nội thất toàn diện: hút bụi, giặt ghế nỉ/da, vệ sinh trần - taplo - khe kẽ, khử khuẩn khử mùi và dưỡng bề mặt. Hạng mục gồm Hút bụi & làm sạch khô toàn bộ Giặt & vệ sinh chi tiết ghế, sàn, trần Khử khuẩn - khử mùi bằng ozone Dưỡng da, nhựa, cao su Thông số dịch vụ Thời gian thi công 3 - 5 giờ Khử mùi Ozone diệ",
+      "kind": "service",
+      "short": "Vệ sinh sâu, giặt ghế, khử khuẩn và dưỡng toàn bộ nội thất.",
+      "price": "1.500.000₫",
+      "oldPrice": "",
+      "brand": "AutoCare Studio",
+      "gallery": [
+        "/sites/autocare/detailing-noi-that-cao-cap-1-730b09ac.webp",
+        "/sites/autocare/interior-before-1200-3941ce4d.webp",
+        "/sites/autocare/interior-after-1200-6a403214.webp"
+      ],
+      "body": "<div>\n<p>Chăm sóc nội thất toàn diện: hút bụi, giặt ghế nỉ/da, vệ sinh trần - taplo - khe kẽ, khử khuẩn khử mùi và dưỡng bề mặt.</p><h6>Hạng mục gồm</h6><ul><li>Hút bụi &amp; làm sạch khô toàn bộ</li><li>Giặt &amp; vệ sinh chi tiết ghế, sàn, trần</li><li>Khử khuẩn - khử mùi bằng ozone</li><li>Dưỡng da, nhựa, cao su</li></ul><h6>Thông số dịch vụ</h6><table><tbody><tr><td>Thời gian thi công</td><td>3 - 5 giờ</td></tr><tr><td>Khử mùi</td><td>Ozone diệt khuẩn</td></tr><tr><td>An toàn</td><td>Hoá chất không hại da</td></tr><tr><td>Loại xe phù hợp</td><td>Sedan / SUV / Bán tải / EV</td></tr></tbody></table><h6>Câu hỏi thường gặp</h6><h3>Ghế da giặt có bị bong tróc không?</h3><p>Không, dùng dung dịch chuyên dụng cho da và dưỡng lại sau khi vệ sinh.</p><h3>Bao lâu nên detailing nội thất một lần?</h3><p>Khuyến nghị 3 - 6 tháng/lần tuỳ tần suất sử dụng.</p>\n</div>",
+      "videos": [
+        {
+          "title": "Detailing Nội Thất Cao Cấp - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Detailing Nội Thất Cao Cấp - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Detailing Nội Thất Cao Cấp - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Detailing Nội Thất Cao Cấp - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Detailing Nội Thất Cao Cấp - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [
+        {
+          "title": "",
+          "before": "/sites/autocare/interior-before-1200-3941ce4d.webp",
+          "after": "/sites/autocare/interior-after-1200-6a403214.webp"
+        }
+      ],
+      "related": [],
+      "process": [
+        {
+          "title": "Kiểm tra nội thất",
+          "text": "Đánh giá vết bẩn, mùi",
+          "image": ""
+        },
+        {
+          "title": "Hút bụi & làm sạch khô",
+          "text": "Ghế, sàn, khe kẽ",
+          "image": ""
+        },
+        {
+          "title": "Giặt & vệ sinh chi tiết",
+          "text": "Nỉ, da, trần, taplo",
+          "image": ""
+        },
+        {
+          "title": "Khử khuẩn - khử mùi",
+          "text": "Ozone hoặc hơi nước nóng",
+          "image": ""
+        },
+        {
+          "title": "Dưỡng bề mặt",
+          "text": "Da, nhựa, cao su",
+          "image": ""
+        },
+        {
+          "title": "Nghiệm thu",
+          "text": "Bàn giao khoang nội thất sạch",
+          "image": ""
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Cam kết & Bảo hành",
+          "body": "<div id=\"svc-tab-1\">\n<div>\n<div>\n<div></div>\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách đặt lịch",
+          "body": "<div id=\"svc-tab-2\">\n<div>\n<div>\n<div></div>\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/khu-mui-diet-khuan-ozone": {
+      "title": "Khử Mùi & Diệt Khuẩn Ozone",
+      "description": "Công nghệ ozone diệt khuẩn, nấm mốc và khử triệt để mùi khó chịu trong khoang lái, trả lại không khí trong lành, an toàn cho sức khoẻ. Hạng mục gồm Vệ sinh nhanh bề mặt nội thất Xử lý dàn lạnh & hốc gió Diệt khuẩn - khử mùi bằng ozone Kiểm tra & thông gió sau xử lý Thông số dịch vụ Thời gian thi công 45 - 60 phút Hiệu ",
+      "kind": "service",
+      "short": "Xử lý mùi ẩm mốc, thuốc lá, thức ăn; diệt khuẩn khoang lái bằng ozone.",
+      "price": "300.000₫",
+      "oldPrice": "",
+      "brand": "AutoCare Studio",
+      "gallery": [
+        "/sites/autocare/khu-mui-diet-khuan-ozone-1-312d784b.webp",
+        "/sites/autocare/ozone-before-1200-a6a3a2c5.webp",
+        "/sites/autocare/ozone-after-1200-7dbb7234.webp"
+      ],
+      "body": "<div>\n<p>Công nghệ ozone diệt khuẩn, nấm mốc và khử triệt để mùi khó chịu trong khoang lái, trả lại không khí trong lành, an toàn cho sức khoẻ.</p><h6>Hạng mục gồm</h6><ul><li>Vệ sinh nhanh bề mặt nội thất</li><li>Xử lý dàn lạnh &amp; hốc gió</li><li>Diệt khuẩn - khử mùi bằng ozone</li><li>Kiểm tra &amp; thông gió sau xử lý</li></ul><h6>Thông số dịch vụ</h6><table><tbody><tr><td>Thời gian thi công</td><td>45 - 60 phút</td></tr><tr><td>Hiệu quả</td><td>Diệt đến 99% vi khuẩn</td></tr><tr><td>An toàn</td><td>Thông gió kỹ sau xử lý</td></tr><tr><td>Loại xe phù hợp</td><td>Sedan / SUV / Bán tải / EV</td></tr></tbody></table><h6>Câu hỏi thường gặp</h6><h3>Ozone có hại không?</h3><p>Sau xử lý xe được thông gió kỹ, đảm bảo an toàn khi sử dụng.</p><h3>Mùi có quay lại không?</h3><p>Nếu xử lý tận gốc nguồn ẩm mốc thì mùi được loại bỏ lâu dài.</p>\n</div>",
+      "videos": [
+        {
+          "title": "Khử Mùi & Diệt Khuẩn Ozone - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Khử Mùi & Diệt Khuẩn Ozone - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Khử Mùi & Diệt Khuẩn Ozone - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Khử Mùi & Diệt Khuẩn Ozone - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Khử Mùi & Diệt Khuẩn Ozone - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [
+        {
+          "title": "",
+          "before": "/sites/autocare/ozone-before-1200-a6a3a2c5.webp",
+          "after": "/sites/autocare/ozone-after-1200-7dbb7234.webp"
+        }
+      ],
+      "related": [],
+      "process": [
+        {
+          "title": "Kiểm tra nội thất",
+          "text": "Đánh giá vết bẩn, mùi",
+          "image": ""
+        },
+        {
+          "title": "Hút bụi & làm sạch khô",
+          "text": "Ghế, sàn, khe kẽ",
+          "image": ""
+        },
+        {
+          "title": "Giặt & vệ sinh chi tiết",
+          "text": "Nỉ, da, trần, taplo",
+          "image": ""
+        },
+        {
+          "title": "Khử khuẩn - khử mùi",
+          "text": "Ozone hoặc hơi nước nóng",
+          "image": ""
+        },
+        {
+          "title": "Dưỡng bề mặt",
+          "text": "Da, nhựa, cao su",
+          "image": ""
+        },
+        {
+          "title": "Nghiệm thu",
+          "text": "Bàn giao khoang nội thất sạch",
+          "image": ""
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Cam kết & Bảo hành",
+          "body": "<div id=\"svc-tab-1\">\n<div>\n<div>\n<div></div>\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách đặt lịch",
+          "body": "<div id=\"svc-tab-2\">\n<div>\n<div>\n<div></div>\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/ev-clean-refresh": {
+      "title": "EV Clean & Refresh",
+      "description": "Gói chăm sóc nhanh thiết kế riêng cho xe điện — hoàn tất trong lúc sạc, giữ khoang lái sạch, khử mùi mà không ảnh hưởng hệ thống điện. Hạng mục gồm Rửa ngoại thất & làm bóng nhanh Hút bụi nội thất, lau bề mặt Khử khuẩn - khử mùi bằng ozone Kiểm tra & vệ sinh gioăng khoang pin Thông số dịch vụ Thời gian thi công 45 phút",
+      "kind": "service",
+      "short": "Gói vệ sinh nhanh cho xe điện: rửa + hút bụi + khử khuẩn ozone trong lúc sạc.",
+      "price": "450.000₫",
+      "oldPrice": "",
+      "brand": "AutoCare Studio",
+      "gallery": [
+        "/sites/autocare/ev-clean-refresh-1-c64a59ee.webp",
+        "/sites/autocare/ev-before-1200-9b43c8fd.webp",
+        "/sites/autocare/ev-after-1200-68a9c345.webp"
+      ],
+      "body": "<div>\n<p>Gói chăm sóc nhanh thiết kế riêng cho xe điện — hoàn tất trong lúc sạc, giữ khoang lái sạch, khử mùi mà không ảnh hưởng hệ thống điện.</p><h6>Hạng mục gồm</h6><ul><li>Rửa ngoại thất &amp; làm bóng nhanh</li><li>Hút bụi nội thất, lau bề mặt</li><li>Khử khuẩn - khử mùi bằng ozone</li><li>Kiểm tra &amp; vệ sinh gioăng khoang pin</li></ul><h6>Thông số dịch vụ</h6><table><tbody><tr><td>Thời gian thi công</td><td>45 phút</td></tr><tr><td>Tần suất khuyến nghị</td><td>2 tuần/lần</td></tr><tr><td>Đặc thù</td><td>An toàn hệ thống điện</td></tr><tr><td>Loại xe phù hợp</td><td>Xe điện các dòng</td></tr></tbody></table><h6>Câu hỏi thường gặp</h6><h3>Vì sao xe điện cần gói riêng?</h3><p>Xe điện cần chú ý khu vực pin và hệ thống điện — quy trình được điều chỉnh phù hợp.</p><h3>Làm trong lúc sạc được không?</h3><p>Được — gói tối ưu 45 phút để hoàn tất trong một cữ sạc nhanh.</p>\n</div>",
+      "videos": [
+        {
+          "title": "EV Clean & Refresh - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "EV Clean & Refresh - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "EV Clean & Refresh - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "EV Clean & Refresh - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "EV Clean & Refresh - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [
+        {
+          "title": "",
+          "before": "/sites/autocare/ev-before-1200-9b43c8fd.webp",
+          "after": "/sites/autocare/ev-after-1200-68a9c345.webp"
+        }
+      ],
+      "related": [],
+      "process": [
+        {
+          "title": "Kiểm tra nội thất",
+          "text": "Đánh giá vết bẩn, mùi",
+          "image": ""
+        },
+        {
+          "title": "Hút bụi & làm sạch khô",
+          "text": "Ghế, sàn, khe kẽ",
+          "image": ""
+        },
+        {
+          "title": "Giặt & vệ sinh chi tiết",
+          "text": "Nỉ, da, trần, taplo",
+          "image": ""
+        },
+        {
+          "title": "Khử khuẩn - khử mùi",
+          "text": "Ozone hoặc hơi nước nóng",
+          "image": ""
+        },
+        {
+          "title": "Dưỡng bề mặt",
+          "text": "Da, nhựa, cao su",
+          "image": ""
+        },
+        {
+          "title": "Nghiệm thu",
+          "text": "Bàn giao khoang nội thất sạch",
+          "image": ""
+        }
+      ],
+      "tabs": [
+        {
+          "title": "Cam kết & Bảo hành",
+          "body": "<div id=\"svc-tab-1\">\n<div>\n<div>\n<div></div>\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách đặt lịch",
+          "body": "<div id=\"svc-tab-2\">\n<div>\n<div>\n<div></div>\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/collections/all": {
+      "title": "Tất cả sản phẩm",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/dem-hoi-ghe-sau-xe-7-cho",
+        "/michelin-m2566-bom-lop",
+        "/70mai-t05-cam-bien-ap-suat-lop",
+        "/lot-ghe-hat-go-4-mua",
+        "/bo-goi-tua-dau-lung-boc-da",
+        "/sparco-goi-tua-dau",
+        "/thung-dung-do-gap-gon-oto",
+        "/luoi-quay-chong-chuot-oto",
+        "/tam-che-nang-kinh-lai-3-lop",
+        "/guardshield-bat-phu-oxford-4d"
+      ],
+      "image": "/sites/autocare/collection_main_banner-725c6ae6.webp",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/cs-ngoai-that-bao-duong": {
+      "title": "Chăm sóc ngoại thất & bảo dưỡng",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/nuoc-rua-xe": {
+      "title": "Nước rửa xe",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/dung-dich-tay-rua": {
+      "title": "Dung dịch tẩy rửa",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/ve-sinh-khoang-may": {
+      "title": "Vệ sinh khoang máy",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/dau-nhot-dong-co": {
+      "title": "Dầu nhớt động cơ",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/bao-ve-danh-bong-son": {
+      "title": "Bảo vệ & đánh bóng sơn xe",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/sap-phu-bao-ve-son": {
+      "title": "Sáp phủ & Bảo vệ sơn",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/danh-bong-hieu-chinh-son": {
+      "title": "Đánh bóng & Hiệu chỉnh sơn",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/cham-soc-kinh-xe": {
+      "title": "Chăm sóc kính xe",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/noi-that-huong-thom": {
+      "title": "Nội thất & hương thơm",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/lot-ghe-hat-go-4-mua",
+        "/bo-goi-tua-dau-lung-boc-da",
+        "/sparco-goi-tua-dau"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/cham-soc-noi-that": {
+      "title": "Chăm sóc nội thất",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/lot-ghe-hat-go-4-mua",
+        "/bo-goi-tua-dau-lung-boc-da",
+        "/sparco-goi-tua-dau"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/nuoc-hoa-khu-mui": {
+      "title": "Nước hoa & Khử mùi",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/thiet-bi-ho-tro-dien-tu": {
+      "title": "Thiết bị hỗ trợ điện tử",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/may-hut-bui-o-to": {
+      "title": "Máy hút bụi ô tô",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/may-loc-khong-khi-o-to": {
+      "title": "Máy lọc không khí ô tô",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/camera-hanh-trinh": {
+      "title": "Camera hành trình",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/thiet-bi-sac": {
+      "title": "Thiết bị sạc",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/bo-chuyen-doi-sac-o-to-dien": {
+      "title": "Bộ chuyển đổi sạc ô tô điện",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/an-toan-lop-xe": {
+      "title": "An toàn & lốp xe",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/dem-hoi-ghe-sau-xe-7-cho",
+        "/michelin-m2566-bom-lop",
+        "/70mai-t05-cam-bien-ap-suat-lop",
+        "/thung-dung-do-gap-gon-oto"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/thiet-bi-giam-sat-va-an-toan-lop": {
+      "title": "Thiết bị giám sát và an toàn lốp",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/70mai-t05-cam-bien-ap-suat-lop"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/bom-lop-mini-o-to": {
+      "title": "Bơm lốp mini ô tô",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/michelin-m2566-bom-lop"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/cham-soc-lop-vanh": {
+      "title": "Chăm sóc lốp & Vành",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/dem-hoi-ghe-sau-o-to-chiu-luc": {
+      "title": "Đệm hơi ghế sau ô tô chịu lực",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/dem-hoi-ghe-sau-xe-7-cho"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/phu-kien-dung-cu-ngoai-that": {
+      "title": "Phụ kiện & dụng cụ ngoại thất",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/luoi-quay-chong-chuot-oto",
+        "/tam-che-nang-kinh-lai-3-lop",
+        "/guardshield-bat-phu-oxford-4d"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/phu-kien-va-dung-cu": {
+      "title": "Phụ kiện và Dụng cụ",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/luoi-quay-chong-chuot-oto",
+        "/tam-che-nang-kinh-lai-3-lop"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/bat-phu-xe-o-to": {
+      "title": "Bạt phủ xe ô tô",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/guardshield-bat-phu-oxford-4d"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/phim-cach-nhiet": {
+      "title": "Phim cách nhiệt",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/tham-lot-san-o-to": {
+      "title": "Thảm lót sàn ô tô",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/hoc-de-do-tien-loi": {
+      "title": "Hộc để đồ tiện lợi",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/thung-dung-do-gap-gon-oto"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/tin-tuc": {
+      "title": "Tin tức & cẩm nang chăm sóc xe — EGA AutoCare",
+      "description": "Kinh nghiệm chọn camera hành trình, phim cách nhiệt, sạc xe điện, chăm sóc nội thất ô tô.",
+      "kind": "blog",
+      "items": [
+        "/uu-dai-thang-9-giam-20-phu-ceramic",
+        "/tang-ve-sinh-noi-that-khi-dat-goi-rua-xe-dinh-ky",
+        "/phu-ceramic-la-gi-co-dang-dau-tu",
+        "/danh-bong-son-xe-khi-nao-can",
+        "/dan-phim-cach-nhiet-chon-loai-nao",
+        "/detailing-noi-that-chuyen-sau",
+        "/5-sai-lam-khi-rua-xe",
+        "/ve-sinh-khoang-may-dung-cach",
+        "/ceramic-vs-ppf-nen-chon-giai-phap-nao",
+        "/bao-lau-nen-rua-xe-1-lan"
+      ]
+    },
+    "/gioi-thieu": {
+      "title": "Giới thiệu",
+      "description": "EGA AutoCare — phụ kiện, thiết bị và dung dịch chăm sóc xe hơi chính hãng, chuyên sâu dòng xe ô tô điện.",
+      "kind": "info",
+      "body": "<div>\n<div>\n<p><strong>EGA AutoCare</strong> là hệ thống chuyên cung cấp phụ kiện và giải pháp chăm sóc xe hơi, đặc biệt tập trung vào dòng <strong>xe ô tô điện</strong> đang phát triển mạnh tại Việt Nam. Chúng tôi mang đến camera hành trình, màn hình Android/CarPlay, âm thanh, phim cách nhiệt, thiết bị sạc EV, dung dịch chăm sóc sơn và các phụ kiện nội – ngoại thất chính hãng.</p><h3>Vì sao chọn EGA AutoCare?</h3><ul><li>100% sản phẩm chính hãng, đầy đủ bảo hành nhà sản xuất.</li><li>Đội ngũ kỹ thuật viên lắp đặt tận nơi, tay nghề cao.</li><li>Am hiểu đặc thù xe điện: sạc, cách nhiệt, tiết kiệm điện năng.</li><li>Tư vấn theo đúng dòng xe và nhu cầu sử dụng.</li><li>Chính sách đổi trả – bảo hành minh bạch.</li></ul><h3>Cam kết</h3><p>Mỗi sản phẩm đến tay khách hàng đều được kiểm tra kỹ trước khi giao và lắp đặt. Mọi thắc mắc vui lòng liên hệ hotline <strong>0859571638</strong> để được hỗ trợ nhanh nhất.</p>\n</div>\n</div>"
+    },
+    "/lien-he": {
+      "title": "Liên hệ",
+      "description": "",
+      "kind": "contact"
+    },
+    "/search": {
+      "title": "Nhập từ khóa để tìm kiếm sản phẩm",
+      "description": "",
+      "kind": "search"
+    },
+    "/cart": {
+      "title": "Giỏ hàng",
+      "description": "",
+      "kind": "cart"
+    },
+    "/dem-hoi-ghe-sau-xe-7-cho": {
+      "title": "Đệm Hơi Ô Tô Cho Xe 7 Chỗ",
+      "description": "Đệm hơi ô tô cho xe 7 chỗ/SUV, chịu tải 300kg, vải Oxford phủ nhung, kèm bơm điện và bộ vá.",
+      "kind": "product",
+      "short": "Đệm hơi biến ghế sau xe 7 chỗ/SUV thành giường nằm êm ái, chịu tải 300kg, kèm bơm điện.",
+      "price": "699.000₫",
+      "oldPrice": "880.000₫",
+      "brand": "AutoCare",
+      "gallery": [
+        "/sites/autocare/dem-hoi-ghe-sau-xe-7-cho-1-84902e0c.webp",
+        "/sites/autocare/dem-hoi-ghe-sau-xe-7-cho-2-d530d674.webp"
+      ],
+      "body": "<div id=\"ega-uti-editable-content\">\n<p><strong>Đệm Hơi Ô Tô Cho Xe 7 Chỗ</strong></p><ul><li>Thiết kế riêng cho dòng xe 7 chỗ và SUV, được nhiều gia đình chọn khi đi xa/cắm trại</li><li>Công dụng biến hàng ghế sau thành giường nằm êm ái khi nghỉ ngơi trên xe</li><li>Phù hợp SUV, bán tải, xe 7 chỗ có khoang ghế sau rộng</li><li>Đã kiểm tra hàng khi nhận, kèm bơm điện và bộ vá</li></ul><h3>Đặc điểm nổi bật</h3><ul><li>Chất liệu vải dù kết hợp Oxford phủ nhung mềm mại, êm ái khi nằm</li><li>Chịu tải tới 300kg, đủ chỗ nằm thoải mái cho 2-3 người</li><li>Bộ đầy đủ gồm đệm chính, 2 gối đầu, miếng vá và bơm điện</li><li>Độ bền cao, sử dụng ổn định 15-20 năm</li></ul><h3>Thông số</h3><table><tbody><tr><td>Chất liệu</td><td>Vải dù + Oxford phủ nhung</td></tr><tr><td>Tải trọng</td><td>Tới 300kg</td></tr><tr><td>Màu sắc</td><td>Đen, xanh navy, xám, kem</td></tr><tr><td>Bộ gồm</td><td>Đệm chính, 2 gối, bộ vá, bơm điện</td></tr><tr><td>Chống nước</td><td>Tốt</td></tr><tr><td>Bảo hành</td><td>12 tháng</td></tr></tbody></table>\n</div>",
+      "videos": [
+        {
+          "title": "Đệm Hơi Ô Tô Cho Xe 7 Chỗ - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Đệm Hơi Ô Tô Cho Xe 7 Chỗ - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Đệm Hơi Ô Tô Cho Xe 7 Chỗ - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Đệm Hơi Ô Tô Cho Xe 7 Chỗ - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Đệm Hơi Ô Tô Cho Xe 7 Chỗ - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [],
+      "related": [],
+      "tabs": [
+        {
+          "title": "Chính sách đổi trả",
+          "body": "<div id=\"tab-info-meta-1\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách giao hàng",
+          "body": "<div id=\"tab-info-meta-2\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/michelin-m2566-bom-lop": {
+      "title": "Bơm Lốp Ô Tô Michelin M2566",
+      "description": "Bơm lốp ô tô Michelin M2566, công suất 168W, tự ngắt khi đủ áp suất, màn hình LCD, đèn LED.",
+      "kind": "product",
+      "short": "Bơm lốp điện tử tự ngắt, công suất 168W, áp suất tối đa 120 PSI, màn hình LCD dễ đọc.",
+      "price": "1.180.000₫",
+      "oldPrice": "",
+      "brand": "Michelin",
+      "gallery": [
+        "/sites/autocare/michelin-m2566-bom-lop-1-1a8ebf69.webp",
+        "/sites/autocare/michelin-m2566-bom-lop-2-a502e457.webp"
+      ],
+      "body": "<div id=\"ega-uti-editable-content\">\n<p><strong>Bơm Lốp Ô Tô Michelin M2566</strong></p><ul><li>Thương hiệu Michelin uy tín, được nhiều chủ xe lựa chọn cho bộ đồ nghề trên xe</li><li>Công dụng bơm lốp nhanh, tự ngắt khi đạt áp suất cài đặt, tránh bơm quá tải</li><li>Phù hợp mọi dòng xe 4-7 chỗ, cắm trực tiếp cổng 12V</li><li>Đã kiểm tra hàng khi nhận</li></ul><h3>Đặc điểm nổi bật</h3><ul><li>Motor 168W bơm nhanh, đạt áp suất tối đa 120 PSI</li><li>Màn hình LCD hiển thị rõ áp suất, chọn được 3 đơn vị KPA/PSI/BAR</li><li>Có đèn LED chiếu sáng hỗ trợ khi bơm lốp ban đêm</li><li>Thiết kế nhỏ gọn 870g, dễ cất trong cốp xe</li></ul><h3>Thông số</h3><table><tbody><tr><td>Công suất</td><td>168W</td></tr><tr><td>Áp suất tối đa</td><td>120 PSI</td></tr><tr><td>Nguồn điện</td><td>12V/15A</td></tr><tr><td>Màn hình</td><td>LCD hiển thị áp suất</td></tr><tr><td>Trọng lượng</td><td>870g</td></tr><tr><td>Dây nguồn</td><td>3.5m</td></tr><tr><td>Vòi bơm</td><td>60cm</td></tr><tr><td>Bảo hành</td><td>12 tháng</td></tr></tbody></table>\n</div>",
+      "videos": [
+        {
+          "title": "Bơm Lốp Ô Tô Michelin M2566 - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Bơm Lốp Ô Tô Michelin M2566 - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Bơm Lốp Ô Tô Michelin M2566 - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Bơm Lốp Ô Tô Michelin M2566 - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Bơm Lốp Ô Tô Michelin M2566 - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [],
+      "related": [],
+      "tabs": [
+        {
+          "title": "Chính sách đổi trả",
+          "body": "<div id=\"tab-info-meta-1\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách giao hàng",
+          "body": "<div id=\"tab-info-meta-2\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/70mai-t05-cam-bien-ap-suat-lop": {
+      "title": "Cảm Biến Áp Suất Lốp Ô Tô 70mai T05 Van Ngoài",
+      "description": "Cảm biến áp suất lốp 70mai T05 van ngoài, màn hình LCD không dây, cảnh báo áp suất - nhiệt độ real-time.",
+      "kind": "product",
+      "short": "Cảm biến áp suất lốp 70mai T05, theo dõi áp suất và nhiệt độ real-time, tự lắp đặt nhanh gọn.",
+      "price": "1.899.000₫",
+      "oldPrice": "2.550.000₫",
+      "brand": "70mai",
+      "gallery": [
+        "/sites/autocare/70mai-t05-cam-bien-ap-suat-lop-1-57123aba.webp",
+        "/sites/autocare/70mai-t05-cam-bien-ap-suat-lop-2-54befe96.webp"
+      ],
+      "body": "<div id=\"ega-uti-editable-content\">\n<p><strong>Cảm Biến Áp Suất Lốp Ô Tô 70mai T05 Van Ngoài</strong></p><ul><li>Thương hiệu 70mai được nhiều chủ xe thông minh tin dùng cho hệ thống TPMS</li><li>Công dụng theo dõi áp suất và nhiệt độ lốp theo thời gian thực, cảnh báo sớm rủi ro</li><li>Phù hợp sedan, SUV, MPV, bán tải</li><li>Đã kiểm tra hàng khi nhận</li></ul><h3>Đặc điểm nổi bật</h3><ul><li>Màn hình LCD không dây, dùng năng lượng mặt trời kết hợp pin sạc</li><li>4 cảm biến ngoài độ chính xác cao, tự động cảnh báo khi áp suất/nhiệt độ bất thường</li><li>Tự lắp đặt trong 10-15 phút, không cần đấu nối điện phức tạp</li><li>Cảnh báo bằng hình ảnh và âm thanh khi phát hiện rò rỉ chậm</li></ul><h3>Thông số</h3><table><tbody><tr><td>Loại cảm biến</td><td>Van ngoài, 4 cái/bộ</td></tr><tr><td>Màn hình</td><td>LCD màu, không dây</td></tr><tr><td>Nguồn điện</td><td>Pin mặt trời + pin sạc lithium qua USB</td></tr><tr><td>Theo dõi</td><td>Áp suất + nhiệt độ đồng thời</td></tr><tr><td>Lắp đặt</td><td>Tự lắp 10-15 phút</td></tr><tr><td>Bảo hành</td><td>12 tháng chính hãng</td></tr></tbody></table>\n</div>",
+      "videos": [
+        {
+          "title": "Cảm Biến Áp Suất Lốp Ô Tô 70mai T05 Van Ngoài - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Cảm Biến Áp Suất Lốp Ô Tô 70mai T05 Van Ngoài - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Cảm Biến Áp Suất Lốp Ô Tô 70mai T05 Van Ngoài - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Cảm Biến Áp Suất Lốp Ô Tô 70mai T05 Van Ngoài - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Cảm Biến Áp Suất Lốp Ô Tô 70mai T05 Van Ngoài - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [],
+      "related": [],
+      "tabs": [
+        {
+          "title": "Chính sách đổi trả",
+          "body": "<div id=\"tab-info-meta-1\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách giao hàng",
+          "body": "<div id=\"tab-info-meta-2\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/lot-ghe-hat-go-4-mua": {
+      "title": "Lót Ghế Hạt Gỗ Ô Tô 4 Mùa Siêu Thoáng Khí",
+      "description": "Lót ghế hạt gỗ ô tô 4 mùa, thoáng khí, vùng massage lưng cổ, bảo vệ nệm ghế gốc.",
+      "kind": "product",
+      "short": "Lót ghế hạt gỗ tự nhiên thoáng khí quanh năm, vùng massage giảm mỏi lưng cổ khi lái xe.",
+      "price": "399.000₫",
+      "oldPrice": "450.000₫",
+      "brand": "AutoCare",
+      "gallery": [
+        "/sites/autocare/lot-ghe-hat-go-4-mua-1-028a24bb.webp",
+        "/sites/autocare/lot-ghe-hat-go-4-mua-2-d58210ac.webp"
+      ],
+      "body": "<div id=\"ega-uti-editable-content\">\n<p><strong>Lót Ghế Hạt Gỗ Ô Tô 4 Mùa Siêu Thoáng Khí</strong></p><ul><li>Chất liệu hạt gỗ tự nhiên kết hợp vải, dùng được quanh năm 4 mùa</li><li>Công dụng tạo cảm giác mát mẻ, giảm mỏi lưng cổ khi lái xe lâu</li><li>Phù hợp mọi dòng xe 4-7 chỗ</li><li>Đã kiểm tra hàng khi nhận</li></ul><h3>Đặc điểm nổi bật</h3><ul><li>Vùng thiết kế massage ở lưng và cổ giúp giảm mỏi khi ngồi lâu</li><li>Bảo vệ nệm ghế gốc khỏi trầy xước, tăng vẻ sang trọng nội thất</li><li>Lắp đặt đơn giản, không cần dụng cụ hỗ trợ</li><li>Độ bền cao, sử dụng ổn định 4-6 năm</li></ul><h3>Thông số</h3><table><tbody><tr><td>Chất liệu</td><td>Hạt gỗ tự nhiên + vải</td></tr><tr><td>Trọng lượng</td><td>1.2kg</td></tr><tr><td>Màu sắc</td><td>Đen, kem, đỏ</td></tr><tr><td>Độ bền</td><td>4-6 năm</td></tr><tr><td>Bảo hành</td><td>12 tháng</td></tr></tbody></table>\n</div>",
+      "videos": [
+        {
+          "title": "Lót Ghế Hạt Gỗ Ô Tô 4 Mùa Siêu Thoáng Khí - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Lót Ghế Hạt Gỗ Ô Tô 4 Mùa Siêu Thoáng Khí - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Lót Ghế Hạt Gỗ Ô Tô 4 Mùa Siêu Thoáng Khí - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Lót Ghế Hạt Gỗ Ô Tô 4 Mùa Siêu Thoáng Khí - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Lót Ghế Hạt Gỗ Ô Tô 4 Mùa Siêu Thoáng Khí - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [],
+      "related": [],
+      "tabs": [
+        {
+          "title": "Chính sách đổi trả",
+          "body": "<div id=\"tab-info-meta-1\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách giao hàng",
+          "body": "<div id=\"tab-info-meta-2\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/bo-goi-tua-dau-lung-boc-da": {
+      "title": "Bộ Gối Tựa Đầu Lưng Bọc Da Ô Tô Cao Cấp",
+      "description": "Bộ gối tựa đầu và đệm lưng bọc da ô tô, lõi latex êm ái, giảm mỏi cổ lưng khi lái xe.",
+      "kind": "product",
+      "short": "Bộ gối tựa đầu và đệm lưng bọc da cao cấp, lõi latex êm ái, hỗ trợ toàn bộ cột sống khi lái xe.",
+      "price": "449.000₫",
+      "oldPrice": "550.000₫",
+      "brand": "AutoCare",
+      "gallery": [
+        "/sites/autocare/bo-goi-tua-dau-lung-boc-da-1-8d71a685.webp",
+        "/sites/autocare/bo-goi-tua-dau-lung-boc-da-2-e0c0b6cf.webp"
+      ],
+      "body": "<div id=\"ega-uti-editable-content\">\n<p><strong>Bộ Gối Tựa Đầu Lưng Bọc Da Ô Tô Cao Cấp</strong></p><ul><li>Chất liệu da công nghiệp cao cấp, được nhiều chủ xe chọn để nâng cấp nội thất</li><li>Công dụng nâng đỡ cổ và lưng, giảm đau mỏi khi ngồi lâu</li><li>Phù hợp mọi dòng xe 4-7 chỗ</li><li>Đã kiểm tra hàng khi nhận</li></ul><h3>Đặc điểm nổi bật</h3><ul><li>Lõi mút latex êm ái kết hợp lớp da bọc cao cấp</li><li>Bộ gồm gối tựa đầu và đệm tựa lưng, hỗ trợ toàn bộ cột sống</li><li>Đàn hồi tốt, thoáng khí, giữ form dáng lâu dài</li><li>5 màu lựa chọn: đen, đỏ, kem, nâu, xám</li></ul><h3>Thông số</h3><table><tbody><tr><td>Chất liệu</td><td>Lõi latex bọc da công nghiệp</td></tr><tr><td>Bộ gồm</td><td>Gối đầu + đệm lưng</td></tr><tr><td>Màu sắc</td><td>Đen, đỏ, kem, nâu, xám</td></tr><tr><td>Kích thước</td><td>40 x 45 x 30 cm/món</td></tr><tr><td>Bảo hành</td><td>12 tháng</td></tr></tbody></table>\n</div>",
+      "videos": [
+        {
+          "title": "Bộ Gối Tựa Đầu Lưng Bọc Da Ô Tô Cao Cấp - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Bộ Gối Tựa Đầu Lưng Bọc Da Ô Tô Cao Cấp - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Bộ Gối Tựa Đầu Lưng Bọc Da Ô Tô Cao Cấp - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Bộ Gối Tựa Đầu Lưng Bọc Da Ô Tô Cao Cấp - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Bộ Gối Tựa Đầu Lưng Bọc Da Ô Tô Cao Cấp - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [],
+      "related": [],
+      "tabs": [
+        {
+          "title": "Chính sách đổi trả",
+          "body": "<div id=\"tab-info-meta-1\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách giao hàng",
+          "body": "<div id=\"tab-info-meta-2\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/sparco-goi-tua-dau": {
+      "title": "Gối Tựa Đầu Ô Tô Sparco",
+      "description": "Gối tựa đầu ô tô Sparco, lõi cao su tự nhiên, vỏ polyester thoáng khí, giảm mỏi cổ khi lái xe.",
+      "kind": "product",
+      "short": "Gối tựa đầu ô tô lõi cao su tự nhiên êm ái, vỏ vải thoáng khí, giảm mỏi cổ khi lái xe đường dài.",
+      "price": "499.000₫",
+      "oldPrice": "600.000₫",
+      "brand": "Sparco",
+      "gallery": [
+        "/sites/autocare/sparco-goi-tua-dau-1-6fe41116.webp",
+        "/sites/autocare/sparco-goi-tua-dau-2-03867ff3.webp"
+      ],
+      "body": "<div id=\"ega-uti-editable-content\">\n<p><strong>Gối Tựa Đầu Ô Tô Sparco</strong></p><ul><li>Thương hiệu phụ kiện ô tô châu Âu Sparco, được nhiều tài xế lâu năm tin dùng</li><li>Công dụng nâng đỡ vùng cổ, giảm mỏi khi lái xe đường dài</li><li>Phù hợp mọi dòng xe 4-7 chỗ</li><li>Đã kiểm tra hàng khi nhận</li></ul><h3>Đặc điểm nổi bật</h3><ul><li>Lõi cao su tự nhiên đàn hồi tốt, an toàn không độc hại</li><li>Vỏ bọc vải polyester có lỗ thoáng khí, hạn chế tích nhiệt</li><li>Thiết kế công thái học ôm sát cổ, giảm đau mỏi vai gáy</li><li>Có 2 màu đen/đỏ phù hợp nội thất nhiều dòng xe</li></ul><h3>Thông số</h3><table><tbody><tr><td>Chất liệu lõi</td><td>Cao su tự nhiên</td></tr><tr><td>Chất liệu vỏ</td><td>Vải polyester</td></tr><tr><td>Kích thước</td><td>29 x 19 x 13 cm</td></tr><tr><td>Trọng lượng</td><td>0.5kg</td></tr><tr><td>Màu sắc</td><td>Đen, Đỏ</td></tr><tr><td>Bảo hành</td><td>12 tháng</td></tr></tbody></table>\n</div>",
+      "videos": [
+        {
+          "title": "Gối Tựa Đầu Ô Tô Sparco - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Gối Tựa Đầu Ô Tô Sparco - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Gối Tựa Đầu Ô Tô Sparco - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Gối Tựa Đầu Ô Tô Sparco - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Gối Tựa Đầu Ô Tô Sparco - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [],
+      "related": [],
+      "tabs": [
+        {
+          "title": "Chính sách đổi trả",
+          "body": "<div id=\"tab-info-meta-1\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách giao hàng",
+          "body": "<div id=\"tab-info-meta-2\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/thung-dung-do-gap-gon-oto": {
+      "title": "Thùng Đựng Đồ Gấp Gọn Ô Tô Đa Năng",
+      "description": "Thùng đựng đồ gấp gọn cho ô tô, nhựa PP cao cấp, dung tích 30L, gấp phẳng tiện cất giữ.",
+      "kind": "product",
+      "short": "Thùng đựng đồ gấp gọn nhựa PP cao cấp, sắp xếp cốp xe gọn gàng, chịu tải tốt.",
+      "price": "349.000₫",
+      "oldPrice": "",
+      "brand": "AutoCare",
+      "gallery": [
+        "/sites/autocare/thung-dung-do-gap-gon-oto-1-7306dcc3.webp",
+        "/sites/autocare/thung-dung-do-gap-gon-oto-2-55e348e5.webp"
+      ],
+      "body": "<div id=\"ega-uti-editable-content\">\n<p><strong>Thùng Đựng Đồ Gấp Gọn Ô Tô Đa Năng</strong></p><ul><li>Chất liệu nhựa PP cao cấp chuẩn Nhật, được nhiều gia đình chọn mang theo khi đi xa</li><li>Công dụng sắp xếp đồ cốp xe gọn gàng, có nắp đậy bảo quản thực phẩm</li><li>Phù hợp mọi dòng xe từ 4 đến 7 chỗ</li><li>Đã kiểm tra hàng khi nhận</li></ul><h3>Đặc điểm nổi bật</h3><ul><li>Gấp gọn khi không dùng, dựng nhanh khi cần chỉ vài giây</li><li>Khớp nối gia cố đinh tán thép chắc chắn, đáy lưới chống mài mòn</li><li>Trọng lượng chứa được tới 20kg đồ, khung chịu lực tới 60kg</li><li>Bộ gồm thùng, túi lót và nắp đậy</li></ul><h3>Thông số</h3><table><tbody><tr><td>Chất liệu</td><td>Nhựa PP cao cấp</td></tr><tr><td>Kích thước</td><td>52 x 36 x 29 cm</td></tr><tr><td>Dung tích</td><td>30L hoặc 56L</td></tr><tr><td>Tải trọng</td><td>Chứa 20kg, khung chịu 60kg</td></tr><tr><td>Gấp gọn</td><td>Có</td></tr><tr><td>Bảo hành</td><td>12 tháng</td></tr></tbody></table>\n</div>",
+      "videos": [
+        {
+          "title": "Thùng Đựng Đồ Gấp Gọn Ô Tô Đa Năng - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Thùng Đựng Đồ Gấp Gọn Ô Tô Đa Năng - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Thùng Đựng Đồ Gấp Gọn Ô Tô Đa Năng - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Thùng Đựng Đồ Gấp Gọn Ô Tô Đa Năng - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Thùng Đựng Đồ Gấp Gọn Ô Tô Đa Năng - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [],
+      "related": [],
+      "tabs": [
+        {
+          "title": "Chính sách đổi trả",
+          "body": "<div id=\"tab-info-meta-1\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách giao hàng",
+          "body": "<div id=\"tab-info-meta-2\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/luoi-quay-chong-chuot-oto": {
+      "title": "Lưới Quây Chống Chuột Ô Tô Loại 1",
+      "description": "Lưới quây chống chuột ô tô lõi thép inox, cao 80cm, lắp nhanh không cần dụng cụ, bền 5-7 năm.",
+      "kind": "product",
+      "short": "Lưới quây chống chuột lõi thép inox chắc chắn, ngăn chuột vào khoang máy, lắp tháo nhanh gọn.",
+      "price": "750.000₫",
+      "oldPrice": "",
+      "brand": "AutoCare",
+      "gallery": [
+        "/sites/autocare/luoi-quay-chong-chuot-oto-1-a5c4618b.webp",
+        "/sites/autocare/luoi-quay-chong-chuot-oto-2-efcda345.webp"
+      ],
+      "body": "<div id=\"ega-uti-editable-content\">\n<p><strong>Lưới Quây Chống Chuột Ô Tô Loại 1</strong></p><ul><li>Giải pháp được nhiều gara và chủ xe tin dùng để ngăn chuột vào khoang máy</li><li>Công dụng quây kín gầm xe, ngăn chuột chui vào làm tổ, cắn dây điện</li><li>Phù hợp từ xe con đến xe 16 chỗ, lắp/tháo nhanh không cần dụng cụ</li><li>Đã kiểm tra hàng khi nhận</li></ul><h3>Đặc điểm nổi bật</h3><ul><li>Lõi thép và inox chắc chắn, bọc lớp vải/nỉ bên ngoài</li><li>Chiều cao tối thiểu 80cm, có dải phản quang an toàn ban đêm</li><li>Có khoá chống trộm đi kèm, an tâm khi đỗ xe qua đêm</li><li>Độ bền cao, sử dụng được 5-7 năm</li></ul><h3>Thông số</h3><table><tbody><tr><td>Chất liệu</td><td>Thép + inox, bọc vải/nỉ</td></tr><tr><td>Chiều cao</td><td>Tối thiểu 80cm</td></tr><tr><td>Màu sắc</td><td>Đen</td></tr><tr><td>Độ bền</td><td>5-7 năm</td></tr><tr><td>Kích cỡ</td><td>9.5m - 15m tuỳ dòng xe</td></tr><tr><td>Bảo hành</td><td>12 tháng</td></tr></tbody></table>\n</div>",
+      "videos": [
+        {
+          "title": "Lưới Quây Chống Chuột Ô Tô Loại 1 - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Lưới Quây Chống Chuột Ô Tô Loại 1 - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Lưới Quây Chống Chuột Ô Tô Loại 1 - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Lưới Quây Chống Chuột Ô Tô Loại 1 - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Lưới Quây Chống Chuột Ô Tô Loại 1 - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [],
+      "related": [],
+      "tabs": [
+        {
+          "title": "Chính sách đổi trả",
+          "body": "<div id=\"tab-info-meta-1\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách giao hàng",
+          "body": "<div id=\"tab-info-meta-2\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/tam-che-nang-kinh-lai-3-lop": {
+      "title": "Tấm Che Nắng Kính Lái Ô Tô Chống Nóng 3 Lớp Siêu Bền",
+      "description": "Tấm che nắng kính lái ô tô 3 lớp phủ nhôm, chống nóng chống tia UV, gấp gọn tiện lợi.",
+      "kind": "product",
+      "short": "Tấm che nắng kính lái 3 lớp phủ nhôm phản quang, giảm nhiệt cabin, lắp nhanh bằng móc kẹp.",
+      "price": "145.000₫",
+      "oldPrice": "300.000₫",
+      "brand": "AutoCare",
+      "gallery": [
+        "/sites/autocare/tam-che-nang-kinh-lai-3-lop-1-10e9d190.webp",
+        "/sites/autocare/tam-che-nang-kinh-lai-3-lop-2-f502e590.webp"
+      ],
+      "body": "<div id=\"ega-uti-editable-content\">\n<p><strong>Tấm Che Nắng Kính Lái Ô Tô Chống Nóng 3 Lớp Siêu Bền</strong></p><ul><li>Công nghệ phủ nhôm 3-4 lớp, được nhiều chủ xe lựa chọn để giảm nóng cabin</li><li>Công dụng phản xạ ánh nắng, chắn tia UV, tia hồng ngoại hiệu quả</li><li>Phù hợp mọi dòng xe 4-7 chỗ, lắp nhanh bằng 2 móc kẹp khung cửa</li><li>Đã kiểm tra hàng khi nhận</li></ul><h3>Đặc điểm nổi bật</h3><ul><li>Cấu trúc 3 lớp: lót cotton chống trầy kính, vải polyester, màng nhôm phản quang</li><li>Mặt bạc hướng ra ngoài phản xạ nhiệt, mặt đen bên trong chống ẩm</li><li>Gấp gọn nhỏ khi không dùng, tiện cất trong xe</li><li>Móc kẹp chắc chắn vào khung cửa, không lo gió thổi bay</li></ul><h3>Thông số</h3><table><tbody><tr><td>Chất liệu</td><td>Cotton + polyester + màng nhôm</td></tr><tr><td>Số lớp</td><td>3-4 lớp</td></tr><tr><td>Kích thước</td><td>92x142cm hoặc 100x147cm</td></tr><tr><td>Chống UV/nhiệt</td><td>Chắn tia UV, hồng ngoại</td></tr><tr><td>Bảo hành</td><td>12 tháng</td></tr></tbody></table>\n</div>",
+      "videos": [
+        {
+          "title": "Tấm Che Nắng Kính Lái Ô Tô Chống Nóng 3 Lớp Siêu Bền - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Tấm Che Nắng Kính Lái Ô Tô Chống Nóng 3 Lớp Siêu Bền - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Tấm Che Nắng Kính Lái Ô Tô Chống Nóng 3 Lớp Siêu Bền - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Tấm Che Nắng Kính Lái Ô Tô Chống Nóng 3 Lớp Siêu Bền - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Tấm Che Nắng Kính Lái Ô Tô Chống Nóng 3 Lớp Siêu Bền - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [],
+      "related": [],
+      "tabs": [
+        {
+          "title": "Chính sách đổi trả",
+          "body": "<div id=\"tab-info-meta-1\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách giao hàng",
+          "body": "<div id=\"tab-info-meta-2\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/guardshield-bat-phu-oxford-4d": {
+      "title": "Bạt Ô Tô Vải Dù Oxford 4D Guardshield Gold",
+      "description": "Bạt phủ ô tô Guardshield Gold vải Oxford 4D, chống nắng mưa bụi, có khoá kéo hông tiện lợi.",
+      "kind": "product",
+      "short": "Bạt phủ xe chất liệu Oxford 4D 4 lớp, chống thấm hoàn toàn, dải phản quang an toàn ban đêm.",
+      "price": "990.000₫",
+      "oldPrice": "1.399.000₫",
+      "brand": "Guardshield",
+      "gallery": [
+        "/sites/autocare/guardshield-bat-phu-oxford-4d-1-37ed764b.webp",
+        "/sites/autocare/guardshield-bat-phu-oxford-4d-2-0e6b4e1b.webp"
+      ],
+      "body": "<div id=\"ega-uti-editable-content\">\n<p><strong>Bạt Ô Tô Vải Dù Oxford 4D Guardshield Gold</strong></p><ul><li>Chất liệu Oxford 4D 4 lớp bền bỉ, được nhiều chủ xe tin dùng cho thời tiết Việt Nam</li><li>Công dụng chống nắng, chống mưa, chống bụi bảo vệ toàn diện lớp sơn xe</li><li>Phù hợp đa dạng dòng xe: Sedan, Hatchback, SUV, Crossover, bán tải</li><li>Đã kiểm tra hàng khi nhận, kèm túi đựng gọn nhẹ</li></ul><h3>Đặc điểm nổi bật</h3><ul><li>Vải Oxford 4D may chỉ đôi chắc chắn, chống thấm nước hoàn toàn</li><li>Dải phản quang cam giúp tăng khả năng nhận diện ban đêm</li><li>Có khoá kéo hông tiện mở cửa xe nhanh mà không cần tháo bạt</li><li>Lỗ thông hơi chống đọng ẩm, viền chun ôm sát thân xe</li></ul><h3>Thông số</h3><table><tbody><tr><td>Chất liệu</td><td>Oxford 4D, 4 lớp</td></tr><tr><td>Màu sắc</td><td>Bạc</td></tr><tr><td>Chống nước</td><td>Hoàn toàn, đường may kín</td></tr><tr><td>Chống UV</td><td>Có, chịu nhiệt 38-42°C</td></tr><tr><td>Size</td><td>L đến 3XL tuỳ dòng xe</td></tr><tr><td>Phụ kiện đi kèm</td><td>Túi đựng, dây khoá</td></tr></tbody></table>\n</div>",
+      "videos": [
+        {
+          "title": "Bạt Ô Tô Vải Dù Oxford 4D Guardshield Gold - video 1",
+          "image": "/sites/autocare/maxresdefault-0da73ba9.webp",
+          "url": "https://www.youtube.com/watch?v=urFiptH2EM4"
+        },
+        {
+          "title": "Bạt Ô Tô Vải Dù Oxford 4D Guardshield Gold - video 2",
+          "image": "/sites/autocare/maxresdefault-28ed98ca.webp",
+          "url": "https://www.youtube.com/watch?v=wcu2rEztSv4"
+        },
+        {
+          "title": "Bạt Ô Tô Vải Dù Oxford 4D Guardshield Gold - video 3",
+          "image": "/sites/autocare/maxresdefault-11a9b0b3.webp",
+          "url": "https://www.youtube.com/watch?v=LW8ShwnSyes"
+        },
+        {
+          "title": "Bạt Ô Tô Vải Dù Oxford 4D Guardshield Gold - video 4",
+          "image": "/sites/autocare/maxresdefault-f480f705.webp",
+          "url": "https://www.youtube.com/watch?v=it3u5mQQED0"
+        },
+        {
+          "title": "Bạt Ô Tô Vải Dù Oxford 4D Guardshield Gold - video 5",
+          "image": "/sites/autocare/maxresdefault-0ff42020.webp",
+          "url": "https://www.youtube.com/watch?v=lJcigfTDWV8"
+        }
+      ],
+      "compare": [],
+      "related": [],
+      "tabs": [
+        {
+          "title": "Chính sách đổi trả",
+          "body": "<div id=\"tab-info-meta-1\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        },
+        {
+          "title": "Chính sách giao hàng",
+          "body": "<div id=\"tab-info-meta-2\">\n<div>\n<div>\n\n<div></div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>"
+        }
+      ]
+    },
+    "/collections/cs-ngoai-that-bao-duong": {
+      "title": "Chăm sóc ngoại thất & bảo dưỡng",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/collections/noi-that-huong-thom": {
+      "title": "Nội thất & hương thơm",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/lot-ghe-hat-go-4-mua",
+        "/bo-goi-tua-dau-lung-boc-da",
+        "/sparco-goi-tua-dau"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/collections/phu-kien-dung-cu-ngoai-that": {
+      "title": "Phụ kiện & dụng cụ ngoại thất",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/luoi-quay-chong-chuot-oto",
+        "/tam-che-nang-kinh-lai-3-lop",
+        "/guardshield-bat-phu-oxford-4d"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/san-pham-noi-bat": {
+      "title": "Sản phẩm nổi bật",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/dem-hoi-ghe-sau-xe-7-cho",
+        "/michelin-m2566-bom-lop",
+        "/70mai-t05-cam-bien-ap-suat-lop",
+        "/lot-ghe-hat-go-4-mua",
+        "/bo-goi-tua-dau-lung-boc-da",
+        "/sparco-goi-tua-dau",
+        "/thung-dung-do-gap-gon-oto",
+        "/luoi-quay-chong-chuot-oto",
+        "/tam-che-nang-kinh-lai-3-lop",
+        "/guardshield-bat-phu-oxford-4d"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/uu-dai-thang-9-giam-20-phu-ceramic": {
+      "title": "Ưu đãi tháng 9: Giảm 20% gói Phủ Ceramic toàn thân",
+      "description": "Nhân dịp mùa mưa sắp tới, EGA AutoCare ưu đãi giảm 20% cho gói Phủ Ceramic toàn thân — áp dụng cho mọi dòng xe, đặt lịch trong tháng. Lớp phủ Ceramic giúp sơn xe chống bám bẩn, chống oxy hoá và giữ độ bóng lâu hơn gấp nhiều lần so với sáp thông thường, đặc biệt hữu ích khi xe thường xuyên phơi mưa nắng. Giảm 20% trên g",
+      "kind": "post",
+      "image": "/sites/autocare/uu-dai-thang-9-giam-20-phu-ceramic-4fc0ba51.webp",
+      "date": "26/08/2026",
+      "body": "<div>\n<div id=\"ega-uti-editable-content\">\n<div>\n<p>Nhân dịp mùa mưa sắp tới, EGA AutoCare ưu đãi giảm 20% cho gói <strong>Phủ Ceramic toàn thân</strong> — áp dụng cho mọi dòng xe, đặt lịch trong tháng.</p><p>Lớp phủ Ceramic giúp sơn xe chống bám bẩn, chống oxy hoá và giữ độ bóng lâu hơn gấp nhiều lần so với sáp thông thường, đặc biệt hữu ích khi xe thường xuyên phơi mưa nắng.</p><ul><li>Giảm 20% trên giá niêm yết gói Phủ Ceramic</li><li>Tặng kèm 1 lần rửa xe cao cấp sau 3 tháng để kiểm tra lớp phủ</li><li>Bảo hành lớp phủ 24 tháng theo đúng cam kết</li></ul><p>Số lượng slot đặt lịch trong tháng có giới hạn, khách hàng nên đặt lịch sớm để giữ ưu đãi.</p>\n<p>\n<div id=\"cate-4351795-5\">\n\n<div>\n<div>\n<div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>\n\n<div>\n\n\n</div>\n<div></div>\n</div>\n\n</div>\n</p></div>\n</div>\n</div>"
+    },
+    "/tang-ve-sinh-noi-that-khi-dat-goi-rua-xe-dinh-ky": {
+      "title": "Tặng ngay vệ sinh nội thất khi đăng ký gói rửa xe định kỳ",
+      "description": "Chăm xe định kỳ đều đặn giúp giữ lớp sơn luôn sáng bóng và hạn chế han gỉ gầm xe. Từ nay đến hết quý, khách đăng ký gói Rửa xe định kỳ 6 tháng sẽ được tặng thêm 1 lần vệ sinh nội thất miễn phí. Gói định kỳ phù hợp với khách hàng đi làm hàng ngày, xe di chuyển nhiều trong nội thành, cần rửa xe thường xuyên nhưng không c",
+      "kind": "post",
+      "image": "/sites/autocare/tang-ve-sinh-noi-that-khi-dat-goi-rua-xe-dinh-ky-ed5adecb.webp",
+      "date": "24/08/2026",
+      "body": "<div>\n<div id=\"ega-uti-editable-content\">\n<div>\n<p>Chăm xe định kỳ đều đặn giúp giữ lớp sơn luôn sáng bóng và hạn chế han gỉ gầm xe. Từ nay đến hết quý, khách đăng ký gói <strong>Rửa xe định kỳ 6 tháng</strong> sẽ được tặng thêm 1 lần vệ sinh nội thất miễn phí.</p><p>Gói định kỳ phù hợp với khách hàng đi làm hàng ngày, xe di chuyển nhiều trong nội thành, cần rửa xe thường xuyên nhưng không có thời gian đặt lịch từng lần.</p><ul><li>Lịch rửa xe cố định hàng tuần/2 tuần theo lựa chọn</li><li>Ưu tiên khung giờ đặt lịch, không cần chờ</li><li>Tặng 1 lần vệ sinh nội thất (áp dụng 1 lần/khách hàng mới)</li></ul>\n<p>\n<div id=\"cate-4351795-5\">\n\n<div>\n<div>\n<div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>\n\n<div>\n\n\n</div>\n<div></div>\n</div>\n\n</div>\n</p></div>\n</div>\n</div>"
+    },
+    "/phu-ceramic-la-gi-co-dang-dau-tu": {
+      "title": "Phủ Ceramic là gì? Có thực sự đáng đầu tư cho xe của bạn?",
+      "description": "Phủ Ceramic là lớp phủ gốc silica dạng lỏng, khi thi công đúng kỹ thuật sẽ liên kết hoá học với lớp sơn xe, tạo một lớp bảo vệ trong suốt, cứng và kỵ nước. Khác với sáp bóng chỉ tồn tại vài tuần, lớp phủ Ceramic tại EGA AutoCare có thể duy trì hiệu quả 18-24 tháng nếu được chăm sóc đúng cách, giúp xe luôn bóng như mới,",
+      "kind": "post",
+      "image": "/sites/autocare/phu-ceramic-la-gi-co-dang-dau-tu-9a49e7cc.webp",
+      "date": "22/08/2026",
+      "body": "<div>\n<div id=\"ega-uti-editable-content\">\n<div>\n<p>Phủ Ceramic là lớp phủ gốc silica dạng lỏng, khi thi công đúng kỹ thuật sẽ liên kết hoá học với lớp sơn xe, tạo một lớp bảo vệ trong suốt, cứng và kỵ nước.</p><p>Khác với sáp bóng chỉ tồn tại vài tuần, lớp phủ Ceramic tại EGA AutoCare có thể duy trì hiệu quả 18-24 tháng nếu được chăm sóc đúng cách, giúp xe luôn bóng như mới, hạn chế bám bụi bẩn và dễ dàng vệ sinh hơn hẳn.</p><p>Quy trình thi công gồm 4 bước chính: rửa &amp; làm sạch sâu, hiệu chỉnh bề mặt sơn (đánh bóng xoá xước nhẹ), phủ Ceramic cao cấp theo lớp, và dưỡng khô trong phòng kiểm soát nhiệt độ.</p><p>Dịch vụ phù hợp nhất với xe mới mua, xe thường xuyên đỗ ngoài trời, hoặc chủ xe muốn giữ giá trị xe khi bán lại.</p>\n<p>\n<div id=\"cate-4351795-5\">\n\n<div>\n<div>\n<div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>\n\n<div>\n\n\n</div>\n<div></div>\n</div>\n\n</div>\n</p></div>\n</div>\n</div>"
+    },
+    "/danh-bong-son-xe-khi-nao-can": {
+      "title": "Đánh bóng sơn xe: khi nào cần và quy trình chuẩn tại xưởng",
+      "description": "Dù được rửa xe thường xuyên, bề mặt ngoại thất ô tô sau một thời gian vẫn mất đi độ sáng bóng ban đầu. Tình trạng sơn xe xuống cấp không chỉ ảnh hưởng trực tiếp đến tính thẩm mỹ mà còn làm giảm giá trị tổng thể của phương tiện. Hiểu rõ nguyên nhân, dấu hiệu nhận biết và quy trình xử lý chuyên nghiệp sẽ giúp bạn bảo vệ ",
+      "kind": "post",
+      "image": "/sites/autocare/danh-bong-son-xe-khi-nao-can-502dc2ee.webp",
+      "date": "20/08/2026",
+      "body": "<div>\n<div id=\"ega-uti-editable-content\">\n<div>\n<p>Dù được rửa xe thường xuyên, bề mặt ngoại thất ô tô sau một thời gian vẫn mất đi độ sáng bóng ban đầu. Tình trạng sơn xe xuống cấp không chỉ ảnh hưởng trực tiếp đến tính thẩm mỹ mà còn làm giảm giá trị tổng thể của phương tiện. Hiểu rõ nguyên nhân, dấu hiệu nhận biết và quy trình xử lý chuyên nghiệp sẽ giúp bạn bảo vệ lớp sơn xe hiệu quả nhất.</p>\n<h2>1. Nguyên nhân khiến bề mặt sơn xe nhanh xuống màu</h2>\n<p>Lớp sơn bóng ngoài cùng (clear coat) của xe hơi rất nhạy cảm với các tác động vật lý và hóa học từ môi trường hằng ngày.</p>\n<h3>1.1. Tác động từ thói quen rửa xe</h3>\n<ul>\n<li><strong>Kỹ thuật sai cách:</strong> Dùng khăn lau bám cát, bọt biển bẩn hoặc giẻ lau khô trên bề mặt bụi bẩn tạo thành các vết xước dăm li ti.</li>\n<li><strong>Hóa chất không đạt chuẩn:</strong> Sử dụng nước rửa chén hoặc hóa chất tẩy rửa có tính kiềm/axit mạnh làm mòn lớp dầu bảo vệ của sơn.</li>\n</ul>\n<h3>1.2. Môi trường và thời tiết</h3>\n<ul>\n<li><strong>Bùi bẩn tích tụ:</strong> Bụi kim loại, tàn sơn, nhựa cây và phân chim bám chặt vào lỗ li ti trên bề mặt sơn.</li>\n<li><strong>Bức xạ UV:</strong> Ánh nắng mặt trời thúc đẩy quá trình oxy hóa tự nhiên, làm bề mặt sơn bị xỉn màu và đục dần theo thời gian.</li>\n</ul>\n<h2>2. Khi nào xe cần được đánh bóng phục hồi?</h2>\n<p>Đánh bóng là quá trình hiệu chỉnh bề mặt sơn để loại bỏ khuyết tật, đưa màu sơn về trạng thái căng mịn ban đầu.</p>\n<h3>2.1. Các dấu hiệu nhận biết bằng mắt thường</h3>\n<ul>\n<li><strong>Vệt xước xoáy màng nhện (swirl marks):</strong> Xuất hiện rõ ràng khi soi đèn chuyên dụng hoặc đỗ xe trực tiếp dưới ánh nắng mặt trời.</li>\n<li><strong>Mất độ phản chiếu:</strong> Bề mặt sơn không còn phản chiếu sắc nét hình ảnh xung quanh, tạo cảm giác một lớp sương mờ bao phủ.</li>\n<li><strong>Ố nước cứng và cặn khoáng:</strong> Các vệt đốm vôi hóa do nước mưa hoặc nước giếng khoan không thể làm sạch bằng xà phòng thông thường.</li>\n</ul>\n<h3>2.2. Kiểm tra bề mặt bằng xúc giác</h3>\n<p>Khi dùng đầu ngón tay lướt nhẹ qua thân xe (có thể bọc qua một lớp nilon mỏng), nếu cảm nhận rõ bề mặt thô ráp, lợn cợn dù xe vừa mới rửa, đó là lúc sơn cần được xử lý khử nhiễm và đánh bóng.</p>\n<h2>3. Quy trình đánh bóng chuẩn tại xưởng EGA AutoCare</h2>\n<p>Để đạt hiệu quả phục hồi tối đa mà vẫn giữ trọn vẹn độ dày an toàn cho lớp sơn zin, EGA AutoCare áp dụng quy trình thi công nghiêm ngặt gồm 4 giai đoạn chính.</p>\n<h3>3.1. Chuẩn bị bề mặt và khử nhiễm chuyên sâu</h3>\n<p>Bề mặt phải sạch hoàn toàn trước khi đưa máy đánh bóng vào thi công:</p>\n<ul>\n<li><strong>Rửa chi tiết đa bước:</strong> Loại bỏ bùn đất, dầu mỡ bám ở các khe kẽ.</li>\n<li><strong>Khử nhiễm hóa học:</strong> Xịt dung dịch chuyên dụng hòa tan bụi sắt, nhựa đường và tàn sơn.</li>\n<li><strong>Tẩy đất sét (Clay bar):</strong> Kéo đất sét chuyên dụng trên bề mặt để nhặt sạch tạp chất cơ học còn sót lại.</li>\n</ul>\n<h3>3.2. Thi công hiệu chỉnh bề mặt sơn</h3>\n<p>Đây là bước cốt lõi đòi hỏi tay nghề cao của kỹ thuật viên:</p>\n<h4>3.2.1. Cắt xước sâu (Compounding)</h4>\n<p>Sử dụng phớt lông cừu hoặc phớt xốp cứng kết hợp xi đánh bóng có độ cắt cao (heavy cut compound) để xóa các vết xước sâu và xước xoáy nặng.</p>\n<h4>3.2.2. Đánh bóng mịn và tạo bóng (Polishing &amp; Finishing)</h4>\n<p>Chuyển sang phớt xốp mềm và xi bóng siêu mịn để xóa các vết xước siêu nhỏ (haze) sinh ra từ bước cắt, đồng thời đẩy độ sâu và độ bóng gương của màu sơn lên mức tối đa.</p>\n<h3>3.3. Kiểm định chất lượng dưới đèn kiểm tra chuyên dụng</h3>\n<p>Toàn bộ xe được lau sạch dầu xi bằng dung dịch kiểm tra sơn (IPA/Panel Wipe). Kỹ thuật viên dùng đèn soi xước ánh sáng chuẩn để kiểm tra từng góc cạnh, đảm bảo loại bỏ triệt để xước xoáy mà không bị che lấp bởi chất làm đầy (fillers).</p>\n<h3>3.4. Phủ bảo vệ bề mặt sơn sau hoàn thiện</h3>\n<p>Lớp sơn sau khi hiệu chỉnh rất mỏng manh và cần được bảo vệ tức thì:</p>\n<ul>\n<li>Thi công lớp phủ bảo vệ (Wax, Sealant hoặc Ceramic/Graphene).</li>\n<li>Tăng cường khả năng kháng nước, chống bám bẩn và ngăn chặn tia cực tím làm hại bề mặt sơn mới phục hồi.</li>\n</ul>\n<h2>4. Lưu ý quan trọng sau khi đánh bóng xe</h2>\n<ul>\n<li>Không rửa xe bằng hóa chất tẩy rửa mạnh trong vòng 7 ngày đầu sau thi công.</li>\n<li>Duy trì thói quen rửa xe đúng kỹ thuật 2 xô với khăn microfiber sạch chuyên dụng.</li>\n<li>Định kỳ bảo dưỡng lớp phủ bảo vệ từ 3–6 tháng một lần để duy trì độ bóng sâu bền lâu.</li>\n</ul>\n<p>\n<div id=\"cate-4351795-5\">\n\n<div>\n<div>\n<div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>\n\n<div>\n\n\n</div>\n<div></div>\n</div>\n\n</div>\n</p></div>\n</div>\n</div>"
+    },
+    "/dan-phim-cach-nhiet-chon-loai-nao": {
+      "title": "Dán phim cách nhiệt: chọn loại nào phù hợp khí hậu Việt Nam",
+      "description": "Khí hậu nhiệt đới nắng nóng khiến việc dán phim cách nhiệt gần như là lựa chọn bắt buộc để bảo vệ nội thất và giảm tải cho hệ thống điều hoà. Khi chọn phim, khách hàng nên quan tâm 3 chỉ số chính: tỷ lệ cản nhiệt (TSER), khả năng chống tia UV và độ trong của phim ở ban đêm để đảm bảo an toàn lái xe. Phim carbon: cản nh",
+      "kind": "post",
+      "image": "/sites/autocare/dan-phim-cach-nhiet-chon-loai-nao-8af7d2fa.webp",
+      "date": "18/08/2026",
+      "body": "<div>\n<div id=\"ega-uti-editable-content\">\n<div>\n<p>Khí hậu nhiệt đới nắng nóng khiến việc dán phim cách nhiệt gần như là lựa chọn bắt buộc để bảo vệ nội thất và giảm tải cho hệ thống điều hoà.</p><p>Khi chọn phim, khách hàng nên quan tâm 3 chỉ số chính: tỷ lệ cản nhiệt (TSER), khả năng chống tia UV và độ trong của phim ở ban đêm để đảm bảo an toàn lái xe.</p><ul><li>Phim carbon: cản nhiệt tốt, giá hợp lý, phù hợp đa số nhu cầu phổ thông</li><li>Phim ceramic: cản nhiệt vượt trội, không nhiễu sóng điện thoại/ETC, độ bền cao</li><li>Phim màu tối: cản sáng tốt nhưng cản nhiệt kém hơn dòng ceramic cùng tầm giá</li></ul><p>EGA AutoCare tư vấn theo đúng nhu cầu sử dụng thực tế và ngân sách, không áp đặt một dòng phim cố định cho mọi khách hàng.</p>\n<p>\n<div id=\"cate-4351795-5\">\n\n<div>\n<div>\n<div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>\n\n<div>\n\n\n</div>\n<div></div>\n</div>\n\n</div>\n</p></div>\n</div>\n</div>"
+    },
+    "/detailing-noi-that-chuyen-sau": {
+      "title": "Detailing nội thất chuyên sâu — làm sạch tận gốc mọi ngóc ngách",
+      "description": "Vệ sinh nội thất thông thường chỉ hút bụi và lau bề mặt, trong khi detailing nội thất chuyên sâu xử lý tận các khe ghế, taplo, trần xe và hệ thống điều hoà — nơi vi khuẩn, nấm mốc và mùi hôi thường tích tụ lâu ngày. Quy trình gồm: hút bụi toàn bộ khoang lái kể cả gầm ghế, vệ sinh chi tiết bằng dụng cụ chuyên dụng cho t",
+      "kind": "post",
+      "image": "/sites/autocare/detailing-noi-that-chuyen-sau-de27d6b5.webp",
+      "date": "16/08/2026",
+      "body": "<div>\n<div id=\"ega-uti-editable-content\">\n<div>\n<p>Vệ sinh nội thất thông thường chỉ hút bụi và lau bề mặt, trong khi <strong>detailing nội thất chuyên sâu</strong> xử lý tận các khe ghế, taplo, trần xe và hệ thống điều hoà — nơi vi khuẩn, nấm mốc và mùi hôi thường tích tụ lâu ngày.</p><p>Quy trình gồm: hút bụi toàn bộ khoang lái kể cả gầm ghế, vệ sinh chi tiết bằng dụng cụ chuyên dụng cho từng chất liệu (da, nỉ, nhựa), diệt khuẩn và khử mùi bằng máy ozone hoặc dung dịch chuyên dụng, cuối cùng dưỡng da và nhựa để chống nứt nẻ, bạc màu.</p><p>Nên thực hiện detailing nội thất mỗi 3-6 tháng, đặc biệt với xe gia đình có trẻ nhỏ hoặc thú cưng.</p>\n<p>\n<div id=\"cate-4351795-5\">\n\n<div>\n<div>\n<div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>\n\n<div>\n\n\n</div>\n<div></div>\n</div>\n\n</div>\n</p></div>\n</div>\n</div>"
+    },
+    "/blogs/all": {
+      "title": "Tất cả tin tức",
+      "description": "",
+      "kind": "blog",
+      "items": [
+        "/uu-dai-thang-9-giam-20-phu-ceramic",
+        "/tang-ve-sinh-noi-that-khi-dat-goi-rua-xe-dinh-ky",
+        "/phu-ceramic-la-gi-co-dang-dau-tu",
+        "/danh-bong-son-xe-khi-nao-can",
+        "/dan-phim-cach-nhiet-chon-loai-nao",
+        "/detailing-noi-that-chuyen-sau",
+        "/5-sai-lam-khi-rua-xe",
+        "/ve-sinh-khoang-may-dung-cach",
+        "/ceramic-vs-ppf-nen-chon-giai-phap-nao",
+        "/bao-lau-nen-rua-xe-1-lan"
+      ]
+    },
+    "/blogs/tin-tuc": {
+      "title": "Tin tức & cẩm nang chăm sóc xe — EGA AutoCare",
+      "description": "Kinh nghiệm chọn camera hành trình, phim cách nhiệt, sạc xe điện, chăm sóc nội thất ô tô.",
+      "kind": "blog",
+      "items": [
+        "/uu-dai-thang-9-giam-20-phu-ceramic",
+        "/tang-ve-sinh-noi-that-khi-dat-goi-rua-xe-dinh-ky",
+        "/phu-ceramic-la-gi-co-dang-dau-tu",
+        "/danh-bong-son-xe-khi-nao-can",
+        "/dan-phim-cach-nhiet-chon-loai-nao",
+        "/detailing-noi-that-chuyen-sau",
+        "/5-sai-lam-khi-rua-xe",
+        "/ve-sinh-khoang-may-dung-cach",
+        "/ceramic-vs-ppf-nen-chon-giai-phap-nao",
+        "/bao-lau-nen-rua-xe-1-lan"
+      ]
+    },
+    "/blogs/all/tagged/dich-vu": {
+      "title": "Tất cả tin tức",
+      "description": "",
+      "kind": "blog",
+      "items": [
+        "/phu-ceramic-la-gi-co-dang-dau-tu",
+        "/danh-bong-son-xe-khi-nao-can",
+        "/dan-phim-cach-nhiet-chon-loai-nao",
+        "/detailing-noi-that-chuyen-sau"
+      ]
+    },
+    "/blogs/all/tagged/khuyen-mai": {
+      "title": "Tất cả tin tức",
+      "description": "",
+      "kind": "blog",
+      "items": [
+        "/uu-dai-thang-9-giam-20-phu-ceramic",
+        "/tang-ve-sinh-noi-that-khi-dat-goi-rua-xe-dinh-ky"
+      ]
+    },
+    "/blogs/all/tagged/kien-thuc": {
+      "title": "Tất cả tin tức",
+      "description": "",
+      "kind": "blog",
+      "items": [
+        "/ceramic-vs-ppf-nen-chon-giai-phap-nao"
+      ]
+    },
+    "/blogs/all/tagged/meo-cham-soc": {
+      "title": "Tất cả tin tức",
+      "description": "",
+      "kind": "blog",
+      "items": [
+        "/5-sai-lam-khi-rua-xe",
+        "/ve-sinh-khoang-may-dung-cach",
+        "/bao-lau-nen-rua-xe-1-lan"
+      ]
+    },
+    "/collections/bao-ve-danh-bong-son": {
+      "title": "Bảo vệ & đánh bóng sơn xe",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/collections/thiet-bi-ho-tro-dien-tu": {
+      "title": "Thiết bị hỗ trợ điện tử",
+      "description": "",
+      "kind": "catalog",
+      "items": [],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/collections/an-toan-lop-xe": {
+      "title": "An toàn & lốp xe",
+      "description": "",
+      "kind": "catalog",
+      "items": [
+        "/dem-hoi-ghe-sau-xe-7-cho",
+        "/michelin-m2566-bom-lop",
+        "/70mai-t05-cam-bien-ap-suat-lop",
+        "/thung-dung-do-gap-gon-oto"
+      ],
+      "image": "",
+      "related": [
+        {
+          "title": "Bảo vệ & đánh bóng sơn",
+          "path": "/collections/bao-ve-danh-bong-son"
+        },
+        {
+          "title": "Thiết bị hỗ trợ điện tử",
+          "path": "/collections/thiet-bi-ho-tro-dien-tu"
+        },
+        {
+          "title": "An toàn & lốp xe",
+          "path": "/collections/an-toan-lop-xe"
+        }
+      ],
+      "serviceCatalog": false
+    },
+    "/5-sai-lam-khi-rua-xe": {
+      "title": "5 sai lầm khi rửa xe khiến sơn xe nhanh xuống cấp",
+      "description": "Không ít chủ xe vô tình làm sơn xe xuống cấp nhanh hơn chỉ vì vài thói quen rửa xe sai cách. Dưới đây là 5 lỗi phổ biến nhất: Rửa xe dưới trời nắng gắt — nước bốc hơi nhanh để lại vệt ố khoáng trên sơn. Dùng chung 1 khăn cho cả xe — bụi bẩn bám trên khăn sẽ tạo vết xước xoáy khi lau các phần khác. Xịt nước áp lực quá g",
+      "kind": "post",
+      "image": "/sites/autocare/5-sai-lam-khi-rua-xe-9a419b15.webp",
+      "date": "14/08/2026",
+      "body": "<div>\n<div id=\"ega-uti-editable-content\">\n<div>\n<p>Không ít chủ xe vô tình làm sơn xe xuống cấp nhanh hơn chỉ vì vài thói quen rửa xe sai cách. Dưới đây là 5 lỗi phổ biến nhất:</p><ol><li><strong>Rửa xe dưới trời nắng gắt</strong> — nước bốc hơi nhanh để lại vệt ố khoáng trên sơn.</li><li><strong>Dùng chung 1 khăn cho cả xe</strong> — bụi bẩn bám trên khăn sẽ tạo vết xước xoáy khi lau các phần khác.</li><li><strong>Xịt nước áp lực quá gần</strong> — dễ làm bong tróc keo dán gioăng cửa, đèn.</li><li><strong>Dùng nước rửa chén thay xà phòng chuyên dụng</strong> — làm mất lớp bảo vệ sáp/ceramic trên sơn.</li><li><strong>Không lau khô ngay sau khi rửa</strong> — nước đọng lâu để lại vệt loang trên bề mặt.</li></ol><p>Để hạn chế các lỗi này, nên rửa xe vào sáng sớm hoặc chiều mát, dùng khăn microfiber riêng cho từng khu vực, và ưu tiên dung dịch chuyên dụng cho xe.</p>\n<p>\n<div id=\"cate-4351795-5\">\n\n<div>\n<div>\n<div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>\n\n<div>\n\n\n</div>\n<div></div>\n</div>\n\n</div>\n</p></div>\n</div>\n</div>"
+    },
+    "/ve-sinh-khoang-may-dung-cach": {
+      "title": "Vệ sinh khoang máy đúng cách, an toàn cho hệ thống điện",
+      "description": "Khoang máy sạch không chỉ giúp xe trông gọn gàng mà còn giúp thợ máy dễ phát hiện các điểm rò rỉ dầu, nước làm mát bất thường khi bảo dưỡng định kỳ. Tuy nhiên, đây là khu vực chứa nhiều chi tiết điện và cảm biến nhạy cảm, nếu vệ sinh sai cách (xịt nước áp lực trực tiếp vào hộp điện, cảm biến) có thể gây chập cháy hoặc ",
+      "kind": "post",
+      "image": "/sites/autocare/ve-sinh-khoang-may-dung-cach-cdf39c8c.webp",
+      "date": "12/08/2026",
+      "body": "<div>\n<div id=\"ega-uti-editable-content\">\n<div>\n<p>Khoang máy sạch không chỉ giúp xe trông gọn gàng mà còn giúp thợ máy dễ phát hiện các điểm rò rỉ dầu, nước làm mát bất thường khi bảo dưỡng định kỳ.</p><p>Tuy nhiên, đây là khu vực chứa nhiều chi tiết điện và cảm biến nhạy cảm, nếu vệ sinh sai cách (xịt nước áp lực trực tiếp vào hộp điện, cảm biến) có thể gây chập cháy hoặc lỗi vặt khó chẩn đoán.</p><p>Tại EGA AutoCare, khoang máy được che chắn kỹ các khu vực điện trước khi xịt rửa, dùng dung dịch tẩy dầu chuyên dụng, sau đó sấy khô hoàn toàn và xịt dưỡng bảo vệ nhựa, cao su khỏi lão hoá do nhiệt.</p>\n<p>\n<div id=\"cate-4351795-5\">\n\n<div>\n<div>\n<div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>\n\n<div>\n\n\n</div>\n<div></div>\n</div>\n\n</div>\n</p></div>\n</div>\n</div>"
+    },
+    "/ceramic-vs-ppf-nen-chon-giai-phap-nao": {
+      "title": "Ceramic vs PPF: nên chọn giải pháp nào cho xe?",
+      "description": "Nhiều khách hàng phân vân giữa phủ Ceramic và dán PPF (Paint Protection Film) vì cả hai đều nhằm bảo vệ lớp sơn xe, nhưng cơ chế và mức độ bảo vệ khác nhau đáng kể. Phủ Ceramic tạo lớp màng cứng chống bám bẩn, chống oxy hoá và tăng độ bóng, chi phí hợp lý hơn, nhưng không chống được va đập nhẹ hay đá văng. PPF là lớp p",
+      "kind": "post",
+      "image": "/sites/autocare/ceramic-vs-ppf-nen-chon-giai-phap-nao-f80f3e2c.webp",
+      "date": "08/08/2026",
+      "body": "<div>\n<div id=\"ega-uti-editable-content\">\n<div>\n<p>Nhiều khách hàng phân vân giữa phủ Ceramic và dán PPF (Paint Protection Film) vì cả hai đều nhằm bảo vệ lớp sơn xe, nhưng cơ chế và mức độ bảo vệ khác nhau đáng kể.</p><p><strong>Phủ Ceramic</strong> tạo lớp màng cứng chống bám bẩn, chống oxy hoá và tăng độ bóng, chi phí hợp lý hơn, nhưng không chống được va đập nhẹ hay đá văng.</p><p><strong>PPF</strong> là lớp phim polyurethane dày, có khả năng tự phục hồi vết xước nhẹ và chống đá văng, sỏi bắn hiệu quả — phù hợp cho các vị trí chịu va chạm nhiều như cản trước, nắp capo, gương chiếu hậu.</p><p>Với nhiều xe, giải pháp tối ưu là kết hợp: dán PPF ở các vị trí dễ va chạm, phủ Ceramic cho toàn bộ thân xe còn lại — vừa bảo vệ vừa giữ độ bóng lâu dài.</p>\n<p>\n<div id=\"cate-4351795-5\">\n\n<div>\n<div>\n<div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>\n\n<div>\n\n\n</div>\n<div></div>\n</div>\n\n</div>\n</p></div>\n</div>\n</div>"
+    },
+    "/bao-lau-nen-rua-xe-1-lan": {
+      "title": "Bao lâu nên rửa xe 1 lần? Lịch chăm sóc xe theo mùa",
+      "description": "Không có một con số cố định cho mọi trường hợp — tần suất rửa xe nên điều chỉnh theo điều kiện sử dụng thực tế: Xe đi trong phố, ít bụi: rửa 1-2 tuần/lần là đủ. Xe đi công trình, đường đất, ven biển: nên rửa ngay sau mỗi chuyến đi để tránh bụi bẩn, muối biển ăn mòn sơn và gầm xe. Mùa mưa: nên rửa gầm xe thường xuyên hơ",
+      "kind": "post",
+      "image": "/sites/autocare/bao-lau-nen-rua-xe-1-lan-01d3e34f.webp",
+      "date": "10/08/2026",
+      "body": "<div>\n<div id=\"ega-uti-editable-content\">\n<div>\n<p>Không có một con số cố định cho mọi trường hợp — tần suất rửa xe nên điều chỉnh theo điều kiện sử dụng thực tế:</p><ul><li><strong>Xe đi trong phố, ít bụi:</strong> rửa 1-2 tuần/lần là đủ.</li><li><strong>Xe đi công trình, đường đất, ven biển:</strong> nên rửa ngay sau mỗi chuyến đi để tránh bụi bẩn, muối biển ăn mòn sơn và gầm xe.</li><li><strong>Mùa mưa:</strong> nên rửa gầm xe thường xuyên hơn để loại bỏ bùn đất, hạn chế han gỉ khung gầm.</li><li><strong>Mùa nắng gắt:</strong> ưu tiên phủ sáp hoặc Ceramic để giảm tần suất rửa mà vẫn giữ độ bóng.</li></ul><p>Ngoài lịch rửa xe, nên kết hợp kiểm tra lốp, gạt mưa và nước làm mát định kỳ để xe luôn trong trạng thái vận hành tốt nhất.</p>\n<p>\n<div id=\"cate-4351795-5\">\n\n<div>\n<div>\n<div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n<div>\n\n</div>\n</div>\n</div>\n\n<div>\n\n\n</div>\n<div></div>\n</div>\n\n</div>\n</p></div>\n</div>\n</div>"
+    }
+  },
+  "logo": "/sites/autocare/logo-5e5d8f7d.webp",
+  "footerLogo": "/sites/autocare/logo-footer-967f17e4.webp",
+  "ogImage": "/sites/autocare/share_fb_home-f06c359b.webp",
+  "logos": {
+    "transparent": "/sites/autocare/header_transparent_logo-bbdf1887.webp",
+    "payment": "/sites/autocare/footer-trustbadge-253f5e2c.webp"
+  },
+  "footerText": "Nơi hội tụ các thương hiệu chăm sóc xe uy tín, mang đến trải nghiệm mua sắm tiện lợi và chiếc xe luôn như mới.",
+  "products": [
+    "/dem-hoi-ghe-sau-xe-7-cho",
+    "/michelin-m2566-bom-lop",
+    "/70mai-t05-cam-bien-ap-suat-lop",
+    "/lot-ghe-hat-go-4-mua",
+    "/bo-goi-tua-dau-lung-boc-da",
+    "/sparco-goi-tua-dau",
+    "/thung-dung-do-gap-gon-oto",
+    "/luoi-quay-chong-chuot-oto",
+    "/tam-che-nang-kinh-lai-3-lop",
+    "/guardshield-bat-phu-oxford-4d"
+  ],
+  "services": [
+    "/rua-xe-detailing",
+    "/khu-mui-diet-khuan-ozone",
+    "/detailing-noi-that-cao-cap",
+    "/danh-bong-phuc-hoi-son",
+    "/dan-phim-cach-nhiet",
+    "/ev-clean-refresh",
+    "/dan-ppf-nhap-khau",
+    "/phu-ceramic-cao-cap"
+  ],
+  "posts": [
+    "/uu-dai-thang-9-giam-20-phu-ceramic",
+    "/tang-ve-sinh-noi-that-khi-dat-goi-rua-xe-dinh-ky",
+    "/phu-ceramic-la-gi-co-dang-dau-tu",
+    "/danh-bong-son-xe-khi-nao-can",
+    "/dan-phim-cach-nhiet-chon-loai-nao",
+    "/detailing-noi-that-chuyen-sau",
+    "/5-sai-lam-khi-rua-xe",
+    "/ve-sinh-khoang-may-dung-cach",
+    "/ceramic-vs-ppf-nen-chon-giai-phap-nao",
+    "/bao-lau-nen-rua-xe-1-lan"
+  ],
+  "groups": [
+    {
+      "path": "/dich-vu",
+      "title": "Dịch vụ chăm xe",
+      "service": true
+    },
+    {
+      "path": "/cham-soc-ngoai-that",
+      "title": "Chăm sóc ngoại thất",
+      "service": true
+    },
+    {
+      "path": "/bao-ve-son-cao-cap",
+      "title": "Bảo vệ sơn cao cấp",
+      "service": true
+    },
+    {
+      "path": "/noi-that-xe-dien",
+      "title": "Nội thất & Xe điện",
+      "service": true
+    },
+    {
+      "path": "/collections/all",
+      "title": "Sản phẩm",
+      "service": false
+    },
+    {
+      "path": "/cs-ngoai-that-bao-duong",
+      "title": "Chăm sóc ngoại thất & bảo dưỡng",
+      "service": false
+    },
+    {
+      "path": "/nuoc-rua-xe",
+      "title": "Nước rửa xe",
+      "service": false
+    },
+    {
+      "path": "/dung-dich-tay-rua",
+      "title": "Dung dịch tẩy rửa",
+      "service": false
+    },
+    {
+      "path": "/ve-sinh-khoang-may",
+      "title": "Vệ sinh khoang máy",
+      "service": false
+    },
+    {
+      "path": "/dau-nhot-dong-co",
+      "title": "Dầu nhớt động cơ",
+      "service": false
+    },
+    {
+      "path": "/bao-ve-danh-bong-son",
+      "title": "Bảo vệ & đánh bóng sơn xe",
+      "service": false
+    },
+    {
+      "path": "/sap-phu-bao-ve-son",
+      "title": "Sáp phủ & Bảo vệ sơn",
+      "service": false
+    },
+    {
+      "path": "/danh-bong-hieu-chinh-son",
+      "title": "Đánh bóng & Hiệu chỉnh sơn",
+      "service": false
+    },
+    {
+      "path": "/cham-soc-kinh-xe",
+      "title": "Chăm sóc kính xe",
+      "service": false
+    },
+    {
+      "path": "/noi-that-huong-thom",
+      "title": "Nội thất & hương thơm",
+      "service": false
+    },
+    {
+      "path": "/cham-soc-noi-that",
+      "title": "Chăm sóc nội thất",
+      "service": false
+    },
+    {
+      "path": "/nuoc-hoa-khu-mui",
+      "title": "Nước hoa & Khử mùi",
+      "service": false
+    },
+    {
+      "path": "/thiet-bi-ho-tro-dien-tu",
+      "title": "Thiết bị hỗ trợ điện tử",
+      "service": false
+    },
+    {
+      "path": "/may-hut-bui-o-to",
+      "title": "Máy hút bụi ô tô",
+      "service": false
+    },
+    {
+      "path": "/may-loc-khong-khi-o-to",
+      "title": "Máy lọc không khí ô tô",
+      "service": false
+    },
+    {
+      "path": "/camera-hanh-trinh",
+      "title": "Camera hành trình",
+      "service": false
+    },
+    {
+      "path": "/thiet-bi-sac",
+      "title": "Thiết bị sạc",
+      "service": false
+    },
+    {
+      "path": "/bo-chuyen-doi-sac-o-to-dien",
+      "title": "Bộ chuyển đổi sạc ô tô điện",
+      "service": false
+    },
+    {
+      "path": "/an-toan-lop-xe",
+      "title": "An toàn & lốp xe",
+      "service": false
+    },
+    {
+      "path": "/thiet-bi-giam-sat-va-an-toan-lop",
+      "title": "Thiết bị giám sát & an toàn lốp",
+      "service": false
+    },
+    {
+      "path": "/bom-lop-mini-o-to",
+      "title": "Bơm lốp mini ô tô",
+      "service": false
+    },
+    {
+      "path": "/cham-soc-lop-vanh",
+      "title": "Chăm sóc lốp & Vành",
+      "service": false
+    },
+    {
+      "path": "/dem-hoi-ghe-sau-o-to-chiu-luc",
+      "title": "Đệm hơi ghế sau ô tô chịu lực",
+      "service": false
+    },
+    {
+      "path": "/phu-kien-dung-cu-ngoai-that",
+      "title": "Phụ kiện & dụng cụ ngoại thất",
+      "service": false
+    },
+    {
+      "path": "/phu-kien-va-dung-cu",
+      "title": "Phụ kiện và Dụng cụ",
+      "service": false
+    },
+    {
+      "path": "/bat-phu-xe-o-to",
+      "title": "Bạt phủ xe ô tô",
+      "service": false
+    },
+    {
+      "path": "/phim-cach-nhiet",
+      "title": "Phim cách nhiệt",
+      "service": false
+    },
+    {
+      "path": "/tham-lot-san-o-to",
+      "title": "Thảm lót sàn ô tô",
+      "service": false
+    },
+    {
+      "path": "/hoc-de-do-tien-loi",
+      "title": "Hộc để đồ tiện lợi",
+      "service": false
+    }
+  ],
+  "blogTags": [
+    {
+      "path": "/blogs/all/tagged/dich-vu",
+      "title": "Dịch vụ"
+    },
+    {
+      "path": "/blogs/all/tagged/khuyen-mai",
+      "title": "Khuyến mãi"
+    },
+    {
+      "path": "/blogs/all/tagged/kien-thuc",
+      "title": "Kiến thức"
+    },
+    {
+      "path": "/blogs/all/tagged/meo-cham-soc",
+      "title": "Mẹo chăm sóc"
+    }
+  ],
+  "carousel": [
+    {
+      "image": "/sites/autocare/home_slider_1-374d5c8c.webp",
+      "mobile": "",
+      "alt": "dai-tiec-km"
+    },
+    {
+      "image": "/sites/autocare/home_slider_2-d389866e.webp",
+      "mobile": "",
+      "alt": "deal-giam-het-co"
+    }
+  ],
+  "pricing": [
+    {
+      "title": "Rửa tiêu chuẩn",
+      "price": "200.000đ",
+      "badge": "",
+      "features": [
+        "Rửa xe cao áp",
+        "Hút bụi nội thất",
+        "Lau khô, vệ sinh kính"
+      ]
+    },
+    {
+      "title": "Rửa cao cấp",
+      "price": "400.000đ",
+      "badge": "",
+      "features": [
+        "Rửa xe cao áp",
+        "Hút bụi nội thất",
+        "Vệ sinh chi tiết nội thất",
+        "Lau khô, dưỡng lốp"
+      ]
+    },
+    {
+      "title": "Phủ Ceramic",
+      "price": "4.500.000đ",
+      "badge": "Phổ biến nhất",
+      "features": [
+        "Rửa & làm sạch sâu",
+        "Hiệu chỉnh bề mặt sơn",
+        "Phủ Ceramic cao cấp",
+        "Bảo hành 2 năm"
+      ]
+    },
+    {
+      "title": "Vệ sinh nội thất",
+      "price": "800.000đ",
+      "badge": "",
+      "features": [
+        "Hút bụi toàn bộ",
+        "Vệ sinh chi tiết nội thất",
+        "Diệt khuẩn, khử mùi",
+        "Dưỡng da, nhựa"
+      ]
+    }
+  ],
+  "promo": {
+    "label": "⚡\n                \n                Ưu đãi giới hạn",
+    "title": "Flash Sale 50% ✨",
+    "gift": "Nhiều quà tặng hấp dẫn Chỉ áp dụng tại Tp.HCM và Hà Nội"
+  },
+  "coupons": [
+    {
+      "title": "Giảm 15%",
+      "text": "Đơn từ 1 triệu · tối đa 150K",
+      "expires": "HSD: 31/12/2026 23:59",
+      "code": "SALE15",
+      "rules": "Áp dụng cho dịch vụ & phụ kiện chăm xe\nKhông áp dụng sản phẩm đang sale\nMỗi khách dùng 1 lần"
+    },
+    {
+      "title": "Giảm 10%",
+      "text": "Đơn từ 500K · tối đa 100K",
+      "expires": "HSD: 30/09/2026 23:59",
+      "code": "SALE10",
+      "rules": "Áp dụng toàn bộ sản phẩm Không cộng gộp với mã khác"
+    },
+    {
+      "title": "Miễn phí vận chuyển",
+      "text": "Đơn từ 1 triệu · toàn quốc",
+      "expires": "HSD: 31/12/2026 23:59",
+      "code": "FREESHIP",
+      "rules": "Áp dụng mọi tỉnh thành Không áp dụng đơn giao hoả tốc"
+    },
+    {
+      "title": "Freeship nội thành HCM",
+      "text": "Đơn từ 500K · giao trong 24h",
+      "expires": "HSD: 31/12/2026 23:59",
+      "code": "SHIPHCM",
+      "rules": "Chỉ áp dụng các quận nội thành Đặt trước 17h giao trong ngày"
+    },
+    {
+      "title": "Giảm 200K",
+      "text": "Đơn dịch vụ từ 2 triệu",
+      "expires": "HSD: 30/11/2026 23:59",
+      "code": "DETAIL200",
+      "rules": "Chỉ áp dụng gói dịch vụ cao cấp\nKhông áp dụng dịch vụ lẻ"
+    },
+    {
+      "title": "Giảm 5% cho khách mới",
+      "text": "Cho đơn hàng đầu tiên",
+      "expires": "HSD: 31/08/2026 23:59",
+      "code": "NEWBIE5",
+      "rules": "Chỉ dành cho khách mua lần đầu Không cộng gộp với mã khác"
+    }
+  ],
+  "processHero": "/sites/autocare/process_steps_hero_car-aa5812fe.webp",
+  "process": [
+    {
+      "title": "Tiếp nhận & tư vấn",
+      "text": "Kiểm tra tình trạng xe, tư vấn gói dịch vụ phù hợp nhất.",
+      "image": "/sites/autocare/process_step_1_icon-ad96c5e2.webp"
+    },
+    {
+      "title": "Báo giá minh bạch",
+      "text": "Báo giá chi tiết từng hạng mục, cam kết không phát sinh.",
+      "image": "/sites/autocare/process_step_2_icon-b6e0d6de.webp"
+    },
+    {
+      "title": "Vệ sinh & chuẩn bị",
+      "text": "Rửa và làm sạch bề mặt kỹ trước khi thi công.",
+      "image": "/sites/autocare/process_step_3_icon-2bdfd6f0.webp"
+    },
+    {
+      "title": "Thi công chuyên nghiệp",
+      "text": "Kỹ thuật viên tay nghề cao thực hiện theo quy trình chuẩn.",
+      "image": "/sites/autocare/process_step_4_icon-9a922053.webp"
+    },
+    {
+      "title": "Kiểm tra chất lượng",
+      "text": "QC từng hạng mục, đảm bảo hoàn thiện trước khi bàn giao.",
+      "image": "/sites/autocare/process_step_5_icon-29ad8f5f.webp"
+    }
+  ],
+  "compare": [
+    {
+      "title": "Đánh bóng & phục hồi sơn",
+      "before": "/sites/autocare/ba_item_1_before-a83d9401.webp",
+      "after": "/sites/autocare/ba_item_1_after-01491334.webp"
+    },
+    {
+      "title": "Vệ sinh nội thất chuyên sâu",
+      "before": "/sites/autocare/ba_item_2_before-5d4846ae.webp",
+      "after": "/sites/autocare/ba_item_2_after-8be1a8b3.webp"
+    }
+  ],
+  "wideBanner": "/sites/autocare/banner_image-6bf1d606.webp",
+  "videos": [
+    {
+      "title": "Xe như mới sau detailing",
+      "image": "/sites/autocare/section_video_img_1-8020721d.webp",
+      "url": "https://www.youtube.com/shorts/smEiCmax10U"
+    },
+    {
+      "title": "Quy trình phủ ceramic chuẩn",
+      "image": "/sites/autocare/section_video_img_2-a880cd7f.webp",
+      "url": "https://www.youtube.com/watch?v=6PapBiQtIEU"
+    },
+    {
+      "title": "Chọn gói chăm xe thế nào?",
+      "image": "/sites/autocare/section_video_img_3-1bdfa80a.webp",
+      "url": "https://www.youtube.com/watch?v=hwIm1xguJZE"
+    },
+    {
+      "title": "Nâng tầm xế yêu với detailing",
+      "image": "/sites/autocare/section_video_img_4-0d5d5a10.webp",
+      "url": "https://www.youtube.com/watch?v=JDeHKBv8Cyg"
+    },
+    {
+      "title": "Xu hướng chăm sóc xe 2025",
+      "image": "/sites/autocare/section_video_img_5-313c3539.webp",
+      "url": "https://www.youtube.com/watch?v=Z0OWK6H5Z-E"
+    },
+    {
+      "title": "Dung dịch chăm xe chuyên dụng",
+      "image": "/sites/autocare/section_video_img_6-6f9fedb0.webp",
+      "url": "https://www.youtube.com/watch?v=6vK3btrX8Nw"
+    }
+  ],
+  "feature": {
+    "image": "/sites/autocare/hot-spots-content-banner-56410199.webp",
+    "text": "Chiếc xe không chỉ là phương tiện — đó là người bạn đồng hành trên mọi cung đường. EGA AutoCare sinh ra để giữ xe bạn luôn như mới, từ lớp sơn bóng đến khoang nội thất sạch thơm. Chúng tôi không chỉ bán sản phẩm chăm xe. Chúng tôi gói ghém sự an tâm vào mỗi hành trình bạn cầm lái. Dung dịch chuyên dụng — làm sạch sâu mà vẫn nâng niu bề mặt xe. Lớp phủ bảo vệ sơn, giữ độ bóng bền lâu qua nắng mưa. Chăm sóc nội thất, để mỗi lần lên xe là một lần dễ chịu. Hiệu quả rõ rệt, đáng đồng tiền qua từng lần sử dụng.",
+    "notes": [
+      "Bề mặt sáng bóng — lớp phủ bảo vệ nâng niu từng centimet sơn xe.",
+      "Lớp phủ ceramic bền bỉ, giữ độ bóng qua nắng mưa.",
+      "Nội thất sạch thơm, biến khoang lái thành không gian dễ chịu của riêng bạn."
+    ]
+  },
+  "benefits": [
+    {
+      "title": "Bảo hành dài hạn",
+      "text": "Dịch vụ bảo hành tới 24 tháng",
+      "image": "/sites/autocare/policies_icon_1-55d52794.webp"
+    },
+    {
+      "title": "Sản phẩm chính hãng",
+      "text": "100% nhập khẩu, hoá đơn đầy đủ",
+      "image": "/sites/autocare/policies_icon_2-701bf0ca.webp"
+    },
+    {
+      "title": "Thi công tận nơi",
+      "text": "Freeship nội thành HCM & HN",
+      "image": "/sites/autocare/policies_icon_3-4454bd93.webp"
+    },
+    {
+      "title": "Hỗ trợ 24/7",
+      "text": "Tư vấn kỹ thuật miễn phí",
+      "image": "/sites/autocare/policies_icon_4-0bece9dc.webp"
+    }
+  ],
+  "sourceMissing": [
+    "/_ext/off",
+    "/account",
+    "/account/login",
+    "/checkout",
+    "/he-thong-cua-hang",
+    "/pages/he-thong-cua-hang"
+  ]
+}

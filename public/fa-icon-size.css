@@ -1,0 +1,8 @@
+/* Generated: carries theme svg sizing/colour over to Font Awesome <i> icons. */
+.coupon-ticket__info i[class*="fa-"]{font-size:1.6rem;line-height:1}
+@media (min-width: 768px) {.scrolling-promotion__item i[class*="fa-"]{font-size:var(--image-height, 100%);line-height:1}}
+.product-contact__chip i[class*="fa-"]{font-size:1.5rem;line-height:1}
+.booking-usp-icon i[class*="fa-"]{font-size:1.8rem;line-height:1}
+.booking-service-icon i[class*="fa-"]{font-size:2.8rem;color:var(--color-primary);line-height:1}
+.popup-mrweb .content .close-popup-mrweb i[class*="fa-"]{font-size:12px;line-height:1}
+.popup-mrweb .icon i[class*="fa-"]{font-size:20px;color:#ffffff;line-height:1}

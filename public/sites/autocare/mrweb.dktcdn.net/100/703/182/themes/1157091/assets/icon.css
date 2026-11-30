@@ -1,5 +1,5 @@
-[class^="icon"], [class*=" icon"] {
-    font-family: 'ega-iconfont' !important;
+[class^="icon"], [class*=" icon"] { /* ega-iconfont removed: icons now Font Awesome CDN */
+    
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     font-style: normal;

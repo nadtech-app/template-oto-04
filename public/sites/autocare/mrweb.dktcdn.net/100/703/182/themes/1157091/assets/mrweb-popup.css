@@ -1,0 +1,191 @@
+.popup-mrweb {
+    position: fixed;
+    bottom: 140px;
+    left: 17px;
+    margin: 0;
+    z-index: 999;
+    top: auto !important;
+}
+
+.popup-mrweb .icon {
+    position: relative;
+    z-index: 4;
+    height: 48px;
+    width: 48px;
+    text-align: center;
+    border-radius: 50%;
+    border: 1px solid #ffffff;
+    cursor: pointer;
+    background: var(--color-primary);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    cursor: pointer;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.popup-mrweb .content {
+    background: var(--color-background);
+    color: var(--color-foreground);
+    padding: 18px;
+    border-radius: 12px;
+    width: 300px;
+    position: absolute;
+    bottom: 32px;
+    left: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    -webkit-transform-origin: 100% bottom;
+    transform-origin: 0 bottom;
+    transform: scale(0);
+    -webkit-transform: scale(0);
+    -moz-transform: scale(0);
+    -ms-transform: scale(0);
+    -o-transform: scale(0);
+    transition: -webkit-transform 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+    transition: transform 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+    transition: transform 0.35s cubic-bezier(0.165, 0.84, 0.44, 1),-webkit-transform 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+    -webkit-transition: transform 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.popup-mrweb.active .content {
+    -ms-transition-delay: 0.1s;
+    -webkit-transition-delay: 0.15s;
+    transition-delay: 0.1s;
+    transform: scale(1);
+    -webkit-transform: scale(1);
+    -moz-transform: scale(1);
+    -ms-transform: scale(1);
+    -o-transform: scale(1);
+}
+
+@media (max-width: 500px) {
+    .popup-mrweb .content {
+        width:250px
+    }
+}
+
+.popup-mrweb .content .title {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.35;
+    /* Chừa chỗ cho nút đóng để dòng tiêu đề không chui xuống dưới nút */
+    padding-right: 28px;
+    margin-bottom: 12px
+}
+
+/* Nút đóng: canh theo padding của popup, vùng bấm 28px cho dễ chạm trên mobile
+   (bản cũ chỉ 15px và dính sát góc) */
+.popup-mrweb .content .close-popup-mrweb {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    opacity: 0.55;
+    transition: opacity 0.2s ease, background-color 0.2s ease;
+    cursor: pointer
+}
+
+.popup-mrweb .content .close-popup-mrweb:hover {
+    opacity: 1;
+    background-color: rgba(0, 0, 0, 0.06)
+}
+
+.popup-mrweb .content .close-popup-mrweb svg {
+    width: 12px;
+    height: 12px;
+    display: block
+}
+
+.popup-mrweb .content .close-popup-mrweb svg path {
+    fill: currentColor
+}
+
+.popup-mrweb .content ul {
+    margin-bottom: 12px
+}
+
+.popup-mrweb .content ul li {
+    margin-bottom: 4px
+}
+
+.popup-mrweb .content ul li:last-child {
+    margin-bottom: 0
+}
+
+.popup-mrweb .content ul li svg {
+    margin-right: 10px
+}
+
+.popup-mrweb .content ul li svg path {
+    fill: #fff
+}
+
+.popup-mrweb .content ul li a {
+     
+	font-size: 13px;
+}
+
+.popup-mrweb .content ul li a:hover {
+    opacity: 0.8
+}
+
+.popup-mrweb .content .ghichu {
+    font-style: italic;
+    font-size: 13px;
+    line-height: 1.5;
+    padding-top: 12px;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    opacity: 0.75
+}
+.popup-mrweb .icon svg {
+    fill: #ffffff;
+    width: 20px;
+    height: 20px;
+    transition: opacity 0.35s ease-in-out, -webkit-transform 0.35s ease-in-out;
+    transition: opacity 0.35s ease-in-out, transform 0.35s ease-in-out;
+    transition: opacity 0.35s ease-in-out, transform 0.35s ease-in-out, -webkit-transform 0.35s ease-in-out;
+    animation: iconSkew 1s infinite ease-out;
+    min-height: -webkit-fill-available;
+}
+
+@keyframes iconSkew {
+    0% {
+        transform: rotate(0deg) scale(1) skew(1deg)
+    }
+
+    10% {
+        transform: rotate(-25deg) scale(1) skew(1deg)
+    }
+
+    20% {
+        transform: rotate(25deg) scale(1) skew(1deg)
+    }
+
+    30% {
+        transform: rotate(-25deg) scale(1) skew(1deg)
+    }
+
+    40% {
+        transform: rotate(25deg) scale(1) skew(1deg)
+    }
+
+    50% {
+        transform: rotate(0deg) scale(1) skew(1deg)
+    }
+
+    100% {
+        transform: rotate(0deg) scale(1) skew(1deg)
+    }
+}
+/* Fix: popup ẩn (scale 0) vẫn chiếm hit-area → chặn click section dưới góc trái.
+   Chỉ cho .content nhận pointer khi đang mở. */
+.popup-mrweb .content { pointer-events: none; visibility: hidden; }
+.popup-mrweb.active .content { pointer-events: auto; visibility: visible; }

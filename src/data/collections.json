@@ -1,0 +1,691 @@
+[
+  {
+    "handle": "an-toan-lop-xe",
+    "id": "4352208",
+    "title": "An toàn & lốp xe",
+    "vendors": [
+      "Michelin",
+      "70mai",
+      "AutoCare",
+      "AirPro",
+      "ComfyRide",
+      "TyreSense",
+      "TidyCar",
+      "TireLab"
+    ],
+    "types": [
+      "Bơm lốp mini ô tô",
+      "Đệm hơi ghế sau ô tô chịu lực",
+      "Thiết bị giám sát và an toàn lốp",
+      "Hộc để đồ tiện lợi",
+      "Chăm sóc lốp & Vành"
+    ],
+    "products": [
+      "dem-hoi-ghe-sau-xe-7-cho",
+      "michelin-m2566-bom-lop",
+      "70mai-t05-cam-bien-ap-suat-lop",
+      "thung-dung-do-gap-gon-oto"
+    ]
+  },
+  {
+    "handle": "bao-ve-danh-bong-son",
+    "id": "4352205",
+    "title": "Bảo vệ & đánh bóng sơn xe",
+    "vendors": [
+      "3M",
+      "CeraGloss",
+      "ClearViz",
+      "GlossPro"
+    ],
+    "types": [
+      "Sáp phủ & Bảo vệ sơn",
+      "Chăm sóc kính xe",
+      "Đánh bóng & Hiệu chỉnh sơn"
+    ],
+    "products": [
+      "3m-chong-bam-nuoc-kinh-xe",
+      "ceragloss-wax-sap-phu-bong-bao-ve-son-carnauba"
+    ]
+  },
+  {
+    "handle": "bao-ve-son-cao-cap",
+    "id": "4352218",
+    "title": "Bảo vệ sơn cao cấp",
+    "vendors": [],
+    "types": [],
+    "products": [
+      "dan-ppf-nhap-khau",
+      "phu-ceramic-cao-cap"
+    ]
+  },
+  {
+    "handle": "bat-phu-xe-o-to",
+    "id": "4351673",
+    "title": "Bạt phủ xe ô tô",
+    "vendors": [
+      "Guardshield",
+      "AutoGuard"
+    ],
+    "types": [],
+    "products": [
+      "guardshield-bat-phu-oxford-4d",
+      "autoguard-bat-phu-xe"
+    ]
+  },
+  {
+    "handle": "bo-chuyen-doi-sac-o-to-dien",
+    "id": "4351676",
+    "title": "Bộ chuyển đổi sạc ô tô điện",
+    "vendors": [],
+    "types": [],
+    "products": []
+  },
+  {
+    "handle": "bom-lop-mini-o-to",
+    "id": "4351680",
+    "title": "Bơm lốp mini ô tô",
+    "vendors": [
+      "Michelin",
+      "AirPro"
+    ],
+    "types": [],
+    "products": [
+      "michelin-m2566-bom-lop"
+    ]
+  },
+  {
+    "handle": "camera-hanh-trinh",
+    "id": "4351671",
+    "title": "Camera hành trình",
+    "vendors": [
+      "Crystal",
+      "Omni",
+      "RoadCam"
+    ],
+    "types": [],
+    "products": [
+      "crystal-4k-waterproof-camera",
+      "omni-x800-dash-camera"
+    ]
+  },
+  {
+    "handle": "cham-soc-kinh-xe",
+    "id": "4351610",
+    "title": "Chăm sóc kính xe",
+    "vendors": [
+      "3M",
+      "ClearViz"
+    ],
+    "types": [],
+    "products": [
+      "3m-chong-bam-nuoc-kinh-xe"
+    ]
+  },
+  {
+    "handle": "cham-soc-lop-vanh",
+    "id": "4351609",
+    "title": "Chăm sóc lốp & Vành",
+    "vendors": [],
+    "types": [],
+    "products": []
+  },
+  {
+    "handle": "cham-soc-ngoai-that",
+    "id": "4352217",
+    "title": "Chăm sóc ngoại thất",
+    "vendors": [],
+    "types": [],
+    "products": [
+      "rua-xe-detailing",
+      "danh-bong-phuc-hoi-son",
+      "dan-phim-cach-nhiet"
+    ]
+  },
+  {
+    "handle": "cham-soc-noi-that",
+    "id": "4351607",
+    "title": "Chăm sóc nội thất",
+    "vendors": [
+      "AutoCare",
+      "Sparco",
+      "PureCabin"
+    ],
+    "types": [
+      "Chăm sóc nội thất",
+      "Dung dịch tẩy rửa"
+    ],
+    "products": [
+      "lot-ghe-hat-go-4-mua",
+      "bo-goi-tua-dau-lung-boc-da",
+      "sparco-goi-tua-dau",
+      "purecabin-interior-dung-dich-ve-sinh-noi-that-da-nang"
+    ]
+  },
+  {
+    "handle": "all",
+    "id": "0",
+    "title": "Tất cả sản phẩm",
+    "vendors": [
+      "70mai",
+      "Sparco",
+      "AutoCare",
+      "Guardshield",
+      "Purify",
+      "Medicar",
+      "3M",
+      "Areon",
+      "Gocado",
+      "JK",
+      "Michelin",
+      "Baseus",
+      "Suitu",
+      "AutoCare Studio",
+      "Flamingo",
+      "Crystal",
+      "Kombat",
+      "Omni",
+      "Gladiator",
+      "Kangaroo",
+      "National Lub",
+      "AirPro",
+      "ComfyRide",
+      "ClearShield",
+      "TyreSense",
+      "VOLTIQ",
+      "TidyCar",
+      "AutoNest",
+      "AutoGuard",
+      "VoltGo",
+      "RoadCam",
+      "DetailKit",
+      "CeraGloss",
+      "AromaCar",
+      "ClearViz",
+      "TireLab",
+      "EngineOne",
+      "PureCabin",
+      "GlossPro",
+      "ProClean",
+      "FoamTech"
+    ],
+    "types": [
+      "Phụ kiện",
+      "Máy lọc không khí ô tô",
+      "Máy hút bụi ô tô",
+      "Dịch vụ",
+      "Dầu nhớt động cơ",
+      "Bơm lốp mini ô tô",
+      "Đệm hơi ghế sau ô tô chịu lực",
+      "Phim cách nhiệt",
+      "Thiết bị giám sát và an toàn lốp",
+      "Bộ chuyển đổi sạc ô tô điện",
+      "Hộc để đồ tiện lợi",
+      "Thảm lót sàn ô tô",
+      "Bạt phủ xe ô tô",
+      "Thiết bị sạc",
+      "Camera hành trình",
+      "Phụ kiện và Dụng cụ",
+      "Sáp phủ & Bảo vệ sơn",
+      "Nước hoa & Khử mùi",
+      "Chăm sóc kính xe",
+      "Chăm sóc lốp & Vành",
+      "Vệ sinh khoang máy",
+      "Chăm sóc nội thất",
+      "Đánh bóng & Hiệu chỉnh sơn",
+      "Dung dịch tẩy rửa",
+      "Nước rửa xe"
+    ],
+    "products": [
+      "bo-khan-microfiber-qua-tang",
+      "dem-hoi-ghe-sau-xe-7-cho",
+      "michelin-m2566-bom-lop",
+      "70mai-t05-cam-bien-ap-suat-lop",
+      "lot-ghe-hat-go-4-mua",
+      "bo-goi-tua-dau-lung-boc-da",
+      "sparco-goi-tua-dau",
+      "thung-dung-do-gap-gon-oto",
+      "luoi-quay-chong-chuot-oto",
+      "tam-che-nang-kinh-lai-3-lop",
+      "guardshield-bat-phu-oxford-4d",
+      "purify-vehicle-may-loc-khong-khi-ion"
+    ],
+    "pages": 4,
+    "banner": true,
+    "sort": null
+  },
+  {
+    "handle": "cs-ngoai-that-bao-duong",
+    "id": "4352204",
+    "title": "Chăm sóc ngoại thất & bảo dưỡng",
+    "vendors": [
+      "Flamingo",
+      "Kombat",
+      "Gladiator",
+      "Kangaroo",
+      "National Lub",
+      "EngineOne",
+      "PureCabin",
+      "ProClean",
+      "FoamTech"
+    ],
+    "types": [
+      "Dầu nhớt động cơ",
+      "Vệ sinh khoang máy",
+      "Dung dịch tẩy rửa",
+      "Nước rửa xe"
+    ],
+    "products": [
+      "national-cng-special-20w50",
+      "flamingo-carb-choke-cleaner",
+      "national-elite-plus-5w30",
+      "kombat-ceramic-shampoo-hydrocoat",
+      "kangaroo-car-shampoo-650",
+      "gladiator-wash-wax-shampoo",
+      "kangaroo-tar-pitch-cleaner",
+      "kangaroo-choke-carb-cleaner",
+      "national-long-life-5w30-4l",
+      "purecabin-interior-dung-dich-ve-sinh-noi-that-da-nang"
+    ]
+  },
+  {
+    "handle": "noi-that-huong-thom",
+    "id": "4352206",
+    "title": "Nội thất & hương thơm",
+    "vendors": [
+      "AutoCare",
+      "Sparco",
+      "Areon",
+      "Gocado",
+      "AromaCar",
+      "PureCabin"
+    ],
+    "types": [
+      "Nước hoa & Khử mùi",
+      "Chăm sóc nội thất"
+    ],
+    "products": [
+      "lot-ghe-hat-go-4-mua",
+      "bo-goi-tua-dau-lung-boc-da",
+      "sparco-goi-tua-dau",
+      "areon-tinh-dau-treo-xe",
+      "areon-kep-cua-gio-bulgaria",
+      "gocado-aromatic-premium-nuoc-hoa-oto"
+    ]
+  },
+  {
+    "handle": "phu-kien-dung-cu-ngoai-that",
+    "id": "4352209",
+    "title": "Phụ kiện & dụng cụ ngoại thất",
+    "vendors": [
+      "AutoCare",
+      "Guardshield",
+      "ClearShield",
+      "AutoNest",
+      "AutoGuard",
+      "VoltGo",
+      "DetailKit"
+    ],
+    "types": [
+      "Phim cách nhiệt",
+      "Thảm lót sàn ô tô",
+      "Bạt phủ xe ô tô",
+      "Thiết bị sạc",
+      "Phụ kiện và Dụng cụ"
+    ],
+    "products": [
+      "luoi-quay-chong-chuot-oto",
+      "tam-che-nang-kinh-lai-3-lop",
+      "guardshield-bat-phu-oxford-4d",
+      "autoguard-bat-phu-xe"
+    ]
+  },
+  {
+    "handle": "thiet-bi-ho-tro-dien-tu",
+    "id": "4352207",
+    "title": "Thiết bị hỗ trợ điện tử",
+    "vendors": [
+      "Purify",
+      "Medicar",
+      "JK",
+      "Michelin",
+      "Baseus",
+      "Suitu",
+      "Crystal",
+      "Omni",
+      "RoadCam"
+    ],
+    "types": [
+      "Máy lọc không khí ô tô",
+      "Máy hút bụi ô tô",
+      "Camera hành trình"
+    ],
+    "products": [
+      "purify-vehicle-may-loc-khong-khi-ion",
+      "medicar-pro-v2-may-loc-khong-khi",
+      "jk8-may-hut-bui-2-chieu",
+      "michelin-ml204-may-hut-bui",
+      "baseus-at-car-may-hut-bui-cam-tay",
+      "suitu-st6645-may-hut-bui-khong-day",
+      "crystal-4k-waterproof-camera",
+      "omni-x800-dash-camera"
+    ]
+  },
+  {
+    "handle": "danh-bong-hieu-chinh-son",
+    "id": "4351606",
+    "title": "Đánh bóng & Hiệu chỉnh sơn",
+    "vendors": [],
+    "types": [],
+    "products": []
+  },
+  {
+    "handle": "dau-nhot-dong-co",
+    "id": "4351780",
+    "title": "Dầu nhớt động cơ",
+    "vendors": [],
+    "types": [],
+    "products": [
+      "national-cng-special-20w50",
+      "national-elite-plus-5w30",
+      "national-long-life-5w30-4l"
+    ]
+  },
+  {
+    "handle": "dem-hoi-ghe-sau-o-to-chiu-luc",
+    "id": "4351679",
+    "title": "Đệm hơi ghế sau ô tô chịu lực",
+    "vendors": [
+      "AutoCare",
+      "ComfyRide"
+    ],
+    "types": [],
+    "products": [
+      "dem-hoi-ghe-sau-xe-7-cho"
+    ]
+  },
+  {
+    "handle": "dich-vu",
+    "id": "4352125",
+    "title": "Dịch vụ",
+    "vendors": [],
+    "types": [],
+    "products": [
+      "rua-xe-detailing",
+      "khu-mui-diet-khuan-ozone",
+      "detailing-noi-that-cao-cap",
+      "danh-bong-phuc-hoi-son",
+      "dan-phim-cach-nhiet",
+      "ev-clean-refresh",
+      "dan-ppf-nhap-khau",
+      "phu-ceramic-cao-cap"
+    ]
+  },
+  {
+    "handle": "dung-dich-tay-rua",
+    "id": "4351605",
+    "title": "Dung dịch tẩy rửa",
+    "vendors": [
+      "Kangaroo",
+      "ProClean"
+    ],
+    "types": [],
+    "products": [
+      "kangaroo-tar-pitch-cleaner"
+    ]
+  },
+  {
+    "handle": "hoc-de-do-tien-loi",
+    "id": "4351675",
+    "title": "Hộc để đồ tiện lợi",
+    "vendors": [
+      "AutoCare",
+      "TidyCar"
+    ],
+    "types": [],
+    "products": [
+      "thung-dung-do-gap-gon-oto"
+    ]
+  },
+  {
+    "handle": "may-hut-bui-o-to",
+    "id": "4352201",
+    "title": "Máy hút bụi ô tô",
+    "vendors": [
+      "JK",
+      "Michelin",
+      "Baseus",
+      "Suitu"
+    ],
+    "types": [],
+    "products": [
+      "jk8-may-hut-bui-2-chieu",
+      "michelin-ml204-may-hut-bui",
+      "baseus-at-car-may-hut-bui-cam-tay",
+      "suitu-st6645-may-hut-bui-khong-day"
+    ]
+  },
+  {
+    "handle": "may-loc-khong-khi-o-to",
+    "id": "4352202",
+    "title": "Máy lọc không khí ô tô",
+    "vendors": [
+      "Purify",
+      "Medicar"
+    ],
+    "types": [],
+    "products": [
+      "purify-vehicle-may-loc-khong-khi-ion",
+      "medicar-pro-v2-may-loc-khong-khi"
+    ]
+  },
+  {
+    "handle": "noi-that-xe-dien",
+    "id": "4352219",
+    "title": "Nội thất & Xe điện",
+    "vendors": [],
+    "types": [],
+    "products": [
+      "khu-mui-diet-khuan-ozone",
+      "detailing-noi-that-cao-cap",
+      "ev-clean-refresh"
+    ]
+  },
+  {
+    "handle": "nuoc-hoa-khu-mui",
+    "id": "4351611",
+    "title": "Nước hoa & Khử mùi",
+    "vendors": [
+      "Areon",
+      "Gocado",
+      "AromaCar"
+    ],
+    "types": [],
+    "products": [
+      "areon-tinh-dau-treo-xe",
+      "areon-kep-cua-gio-bulgaria",
+      "gocado-aromatic-premium-nuoc-hoa-oto"
+    ]
+  },
+  {
+    "handle": "nuoc-rua-xe",
+    "id": "4351604",
+    "title": "Nước rửa xe",
+    "vendors": [
+      "Kombat",
+      "Kangaroo",
+      "Gladiator",
+      "FoamTech"
+    ],
+    "types": [],
+    "products": [
+      "kombat-ceramic-shampoo-hydrocoat",
+      "kangaroo-car-shampoo-650",
+      "gladiator-wash-wax-shampoo"
+    ]
+  },
+  {
+    "handle": "phim-cach-nhiet",
+    "id": "4351678",
+    "title": "Phim cách nhiệt",
+    "vendors": [],
+    "types": [],
+    "products": []
+  },
+  {
+    "handle": "phu-kien-va-dung-cu",
+    "id": "4351613",
+    "title": "Phụ kiện và Dụng cụ",
+    "vendors": [
+      "AutoCare",
+      "DetailKit"
+    ],
+    "types": [],
+    "products": [
+      "luoi-quay-chong-chuot-oto",
+      "tam-che-nang-kinh-lai-3-lop"
+    ]
+  },
+  {
+    "handle": "san-pham-noi-bat",
+    "id": "4351795",
+    "title": "Sản phẩm nổi bật",
+    "vendors": [
+      "70mai",
+      "Sparco",
+      "AutoCare",
+      "Guardshield",
+      "Purify",
+      "Medicar",
+      "3M",
+      "Areon",
+      "Gocado",
+      "JK",
+      "Michelin",
+      "Baseus",
+      "Suitu",
+      "AutoCare Studio",
+      "Flamingo",
+      "Crystal",
+      "Kombat",
+      "Omni",
+      "Gladiator",
+      "Kangaroo",
+      "National Lub",
+      "AirPro",
+      "ComfyRide",
+      "ClearShield",
+      "TyreSense",
+      "VOLTIQ",
+      "TidyCar",
+      "AutoNest",
+      "AutoGuard",
+      "VoltGo",
+      "RoadCam",
+      "DetailKit",
+      "CeraGloss",
+      "AromaCar",
+      "ClearViz",
+      "TireLab",
+      "EngineOne",
+      "PureCabin",
+      "GlossPro",
+      "ProClean",
+      "FoamTech"
+    ],
+    "types": [
+      "Máy lọc không khí ô tô",
+      "Máy hút bụi ô tô",
+      "Dịch vụ",
+      "Dầu nhớt động cơ",
+      "Bơm lốp mini ô tô",
+      "Đệm hơi ghế sau ô tô chịu lực",
+      "Phim cách nhiệt",
+      "Thiết bị giám sát và an toàn lốp",
+      "Bộ chuyển đổi sạc ô tô điện",
+      "Hộc để đồ tiện lợi",
+      "Thảm lót sàn ô tô",
+      "Bạt phủ xe ô tô",
+      "Thiết bị sạc",
+      "Camera hành trình",
+      "Phụ kiện và Dụng cụ",
+      "Sáp phủ & Bảo vệ sơn",
+      "Nước hoa & Khử mùi",
+      "Chăm sóc kính xe",
+      "Chăm sóc lốp & Vành",
+      "Vệ sinh khoang máy",
+      "Chăm sóc nội thất",
+      "Đánh bóng & Hiệu chỉnh sơn",
+      "Dung dịch tẩy rửa",
+      "Nước rửa xe"
+    ],
+    "products": [
+      "dem-hoi-ghe-sau-xe-7-cho",
+      "michelin-m2566-bom-lop",
+      "70mai-t05-cam-bien-ap-suat-lop",
+      "lot-ghe-hat-go-4-mua",
+      "bo-goi-tua-dau-lung-boc-da",
+      "sparco-goi-tua-dau",
+      "thung-dung-do-gap-gon-oto",
+      "luoi-quay-chong-chuot-oto",
+      "tam-che-nang-kinh-lai-3-lop",
+      "guardshield-bat-phu-oxford-4d",
+      "purify-vehicle-may-loc-khong-khi-ion",
+      "medicar-pro-v2-may-loc-khong-khi"
+    ],
+    "pages": 4
+  },
+  {
+    "handle": "sap-phu-bao-ve-son",
+    "id": "4351612",
+    "title": "Sáp phủ & Bảo vệ sơn",
+    "vendors": [],
+    "types": [],
+    "products": [
+      "ceragloss-wax-sap-phu-bong-bao-ve-son-carnauba"
+    ]
+  },
+  {
+    "handle": "tham-lot-san-o-to",
+    "id": "4351674",
+    "title": "Thảm lót sàn ô tô",
+    "vendors": [],
+    "types": [],
+    "products": []
+  },
+  {
+    "handle": "thiet-bi-giam-sat-va-an-toan-lop",
+    "id": "4351677",
+    "title": "Thiết bị giám sát và an toàn lốp",
+    "vendors": [
+      "70mai",
+      "TyreSense"
+    ],
+    "types": [],
+    "products": [
+      "70mai-t05-cam-bien-ap-suat-lop"
+    ]
+  },
+  {
+    "handle": "thiet-bi-sac",
+    "id": "4351672",
+    "title": "Thiết bị sạc",
+    "vendors": [],
+    "types": [],
+    "products": []
+  },
+  {
+    "handle": "ve-sinh-khoang-may",
+    "id": "4351608",
+    "title": "Vệ sinh khoang máy",
+    "vendors": [
+      "Flamingo",
+      "Kangaroo",
+      "EngineOne"
+    ],
+    "types": [],
+    "products": [
+      "flamingo-carb-choke-cleaner",
+      "kangaroo-choke-carb-cleaner"
+    ]
+  }
+]

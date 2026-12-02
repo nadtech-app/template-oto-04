@@ -4,7 +4,7 @@ import path from "node:path";
 export type ThemeScript = { src?: string; code?: string };
 export type Page = {
   slug: string[]; type: string; title: string; description: string; bodyClass: string;
-  styles: string[]; inlineCss: string; scripts: ThemeScript[]; body: string;
+  styles: string[]; scripts: ThemeScript[];
 };
 
 const dir = path.join(process.cwd(), "src/data/pages");
